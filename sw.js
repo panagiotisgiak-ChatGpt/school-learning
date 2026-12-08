@@ -1,6 +1,6 @@
-const CORE='school-learning-core-v1', MATERIAL='school-learning-material-v1';
+const CORE='school-learning-core-v1.1', MATERIAL='school-learning-material-v1';
 const shell=['./','./index.html','./catalog.json','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
-self.addEventListener('install',e=>e.waitUntil(caches.open(CORE).then(c=>c.addAll(shell)).then(()=>self.skipWaiting())));
+self.addEventListener('install',e=>e.waitUntil(caches.open(CORE).then(c=>c.addAll(shell.map(s=>new Request(new URL(s,self.registration.scope),{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('school-learning-core-')&&k!==CORE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!=='GET'||u.origin!==location.origin||!u.href.startsWith(self.registration.scope))return;
 if(u.pathname.endsWith('/catalog.json')||r.mode==='navigate'||shell.some(s=>new URL(s,self.registration.scope).href===u.href)){
