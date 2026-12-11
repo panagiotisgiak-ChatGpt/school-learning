@@ -1,4 +1,4 @@
-const CORE='school-learning-core-v1.5', MATERIAL='school-learning-material-v1';
+const CORE='school-learning-core-v1.6', MATERIAL='school-learning-material-v1';
 const shell=['./','./index.html','./catalog.json','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CORE).then(c=>c.addAll(shell.map(s=>new Request(new URL(s,self.registration.scope),{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('school-learning-core-')&&k!==CORE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
