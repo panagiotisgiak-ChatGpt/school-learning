@@ -483,7 +483,92 @@
               "id": "2-1-1",
               "title": "1. Δυνάμεις μεταξύ ηλεκτρικών φορτίων",
               "materials": [],
-              "units": [],
+              "units": [
+                {
+                  "id": "2-1-1-a",
+                  "title": "Νόμος του Coulomb",
+                  "coverage": "1.1",
+                  "topics": [],
+                  "materials": [
+                    {
+                      "title": "Παρουσίαση – Νόμος του Coulomb (10 διαφάνειες)",
+                      "url": "coulomb.pdf",
+                      "date": "2026-12-12",
+                      "type": "pdf"
+                    },
+                    {
+                      "title": "Τεστ γνώσεων – Νόμος του Coulomb (20 ερωτήσεις)",
+                      "url": "coulomb-test.html",
+                      "date": "2026-12-12",
+                      "type": "quiz"
+                    }
+                  ],
+                  "extras": [
+                    {
+                      "title": "Φυλλάδιο – 10 ασκήσεις με ενδεικτικές λύσεις",
+                      "url": "coulomb-askiseis.pdf",
+                      "date": "2026-12-12",
+                      "type": "pdf"
+                    }
+                  ]
+                },
+                {
+                  "id": "2-1-1-b",
+                  "title": "Ηλεκτρικό πεδίο",
+                  "coverage": "1.2",
+                  "topics": [],
+                  "materials": [
+                    {
+                      "title": "Παρουσίαση – Ηλεκτρικό πεδίο (15 διαφάνειες)",
+                      "url": "ilektriko-pedio.pdf",
+                      "date": "2026-12-12",
+                      "type": "pdf"
+                    },
+                    {
+                      "title": "Τεστ γνώσεων – Ηλεκτρικό πεδίο (20 ερωτήσεις)",
+                      "url": "ilektriko-pedio-test.html",
+                      "date": "2026-12-12",
+                      "type": "quiz"
+                    }
+                  ],
+                  "extras": [
+                    {
+                      "title": "Φυλλάδιο – 10 ασκήσεις με ενδεικτικές λύσεις",
+                      "url": "ilektriko-pedio-askiseis.pdf",
+                      "date": "2026-12-12",
+                      "type": "pdf"
+                    }
+                  ]
+                },
+                {
+                  "id": "2-1-1-c",
+                  "title": "Δυναμικό – Διαφορά δυναμικού",
+                  "coverage": "1.4",
+                  "topics": [],
+                  "materials": [
+                    {
+                      "title": "Παρουσίαση – Δυναμικό – Διαφορά δυναμικού (15 διαφάνειες)",
+                      "url": "dynamiko.pdf",
+                      "date": "2026-12-12",
+                      "type": "pdf"
+                    },
+                    {
+                      "title": "Τεστ γνώσεων – Δυναμικό – Διαφορά δυναμικού (20 ερωτήσεις)",
+                      "url": "dynamiko-test.html",
+                      "date": "2026-12-12",
+                      "type": "quiz"
+                    }
+                  ],
+                  "extras": [
+                    {
+                      "title": "Φυλλάδιο – 10 ασκήσεις με ενδεικτικές λύσεις",
+                      "url": "dynamiko-askiseis.pdf",
+                      "date": "2026-12-12",
+                      "type": "pdf"
+                    }
+                  ]
+                }
+              ],
               "curriculum": [
                 {
                   "id": "2-1-1-1",
@@ -535,6 +620,62 @@
                     }
                   ],
                   "extras": []
+                },
+                {
+                  "id": "2-1-2-b",
+                  "title": "Κανόνες του Kirchhoff",
+                  "coverage": "2.3",
+                  "topics": [],
+                  "materials": [
+                    {
+                      "title": "Παρουσίαση – Κανόνες του Kirchhoff (18 διαφάνειες)",
+                      "url": "kirchhoff.pdf",
+                      "date": "2026-12-12",
+                      "type": "pdf"
+                    },
+                    {
+                      "title": "Τεστ γνώσεων – Κανόνες του Kirchhoff (20 ερωτήσεις)",
+                      "url": "kirchhoff-test.html",
+                      "date": "2026-12-12",
+                      "type": "quiz"
+                    }
+                  ],
+                  "extras": [
+                    {
+                      "title": "Φυλλάδιο – 10 ασκήσεις με ενδεικτικές λύσεις",
+                      "url": "kirchhoff-askiseis.pdf",
+                      "date": "2026-12-12",
+                      "type": "pdf"
+                    }
+                  ]
+                },
+                {
+                  "id": "2-1-2-c",
+                  "title": "Ηλεκτρική αντίσταση – Συνδεσμολογία αντιστατών",
+                  "coverage": "2.4 – 2.5",
+                  "topics": [],
+                  "materials": [
+                    {
+                      "title": "Παρουσίαση – Ηλεκτρική αντίσταση – Συνδεσμολογία αντιστατών (18 διαφάνειες)",
+                      "url": "antistasi-syndesmologia.pdf",
+                      "date": "2026-12-12",
+                      "type": "pdf"
+                    },
+                    {
+                      "title": "Τεστ γνώσεων – Ηλεκτρική αντίσταση – Συνδεσμολογία αντιστατών (20 ερωτήσεις)",
+                      "url": "antistasi-syndesmologia-test.html",
+                      "date": "2026-12-12",
+                      "type": "quiz"
+                    }
+                  ],
+                  "extras": [
+                    {
+                      "title": "Φυλλάδιο – 10 ασκήσεις με ενδεικτικές λύσεις",
+                      "url": "antistasi-syndesmologia-askiseis.pdf",
+                      "date": "2026-12-12",
+                      "type": "pdf"
+                    }
+                  ]
                 }
               ],
               "curriculum": [
@@ -972,5 +1113,5 @@
       "extras": []
     }
   ],
-  "revision": "2026-12-11-v1.7"
+  "revision": "2026-12-12-v1.8"
 }
