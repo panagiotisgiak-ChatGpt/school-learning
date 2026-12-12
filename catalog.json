@@ -368,7 +368,14 @@
                       "date": "2026-12-09"
                     }
                   ],
-                  "extras": []
+                  "extras": [
+                    {
+                      "title": "Κόμικ – Το διπλό ταξίδι του αίματος (12 σελίδες)",
+                      "url": "diplo-taxidi-aimatos-comic.pdf",
+                      "date": "2026-12-12",
+                      "type": "pdf"
+                    }
+                  ]
                 },
                 {
                   "id": "1-2-2-b",
@@ -730,7 +737,20 @@
             {
               "id": "3-1-1",
               "title": "1. Μαγνητικά πεδία",
-              "materials": [],
+              "materials": [
+                {
+                  "title": "Παρουσίαση – Τα μυστικά του μαγνητισμού (20 διαφάνειες)",
+                  "url": "magnitika-pedia.pdf",
+                  "date": "2026-12-12",
+                  "type": "pdf"
+                },
+                {
+                  "title": "Τεστ γνώσεων (20 ερωτήσεις)",
+                  "url": "magnitika-pedia-test.html",
+                  "date": "2026-12-12",
+                  "type": "quiz"
+                }
+              ],
               "units": [],
               "curriculum": [
                 {
@@ -758,7 +778,20 @@
             {
               "id": "3-1-2",
               "title": "2. Επαγωγικά φαινόμενα",
-              "materials": [],
+              "materials": [
+                {
+                  "title": "Παρουσίαση – Η αόρατη μαγεία του ηλεκτρισμού (21 διαφάνειες)",
+                  "url": "epagogika-fainomena.pdf",
+                  "date": "2026-12-12",
+                  "type": "pdf"
+                },
+                {
+                  "title": "Τεστ γνώσεων (20 ερωτήσεις)",
+                  "url": "epagogika-fainomena-test.html",
+                  "date": "2026-12-12",
+                  "type": "quiz"
+                }
+              ],
               "units": [],
               "curriculum": [
                 {
@@ -782,7 +815,20 @@
             {
               "id": "3-1-3",
               "title": "3. Εναλλασσόμενα ρεύματα",
-              "materials": [],
+              "materials": [
+                {
+                  "title": "Παρουσίαση – Το μεγάλο ταξίδι του ηλεκτρισμού (20 διαφάνειες)",
+                  "url": "enallassomena-revmata.pdf",
+                  "date": "2026-12-12",
+                  "type": "pdf"
+                },
+                {
+                  "title": "Τεστ γνώσεων (20 ερωτήσεις)",
+                  "url": "enallassomena-revmata-test.html",
+                  "date": "2026-12-12",
+                  "type": "quiz"
+                }
+              ],
               "units": [],
               "curriculum": [
                 {
@@ -1113,5 +1159,5 @@
       "extras": []
     }
   ],
-  "revision": "2026-12-12-v1.8"
+  "revision": "2026-12-12-v1.9"
 }
