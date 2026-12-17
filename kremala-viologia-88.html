@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Κρεμάλα Βιολογίας | Μαθαίνω &amp; Εξασκούμαι</title>
+<style>
+:root{color-scheme:light;--ink:#172e32;--muted:#627579;--green:#066b58;--green2:#008b6d;--paper:#f3f7f5;--border:#dce7e1;--red:#af3747;--orange:#965018}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,select{font:inherit}button{cursor:pointer;touch-action:manipulation}button:focus-visible,select:focus-visible{outline:3px solid #e8a34c;outline-offset:3px}button:disabled{cursor:default}header{background:#123d39;color:#fff;padding:19px max(16px,calc((100vw - 850px)/2));border-bottom:5px solid #75cba9}header small{display:block;color:#a6e7d0;font-weight:650}h1{font-size:clamp(25px,5.5vw,36px);margin:4px 0 0;letter-spacing:-.7px}main{max-width:850px;margin:auto;padding:16px}h2,h3,p{margin:0}.toolbar{display:flex;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:16px}.field{flex:1;min-width:180px}label{display:block;font-weight:650;font-size:13px;margin:0 0 5px;color:var(--muted)}select{width:100%;background:white;color:var(--ink);border:1px solid #adc4b9;border-radius:12px;padding:12px;min-height:48px}.secondary,.primary,.hintbtn{min-height:46px;border-radius:12px;padding:10px 15px;font-weight:750;border:1px solid #b5c9bf;background:white;color:var(--green)}.primary{background:var(--green);color:white;border-color:var(--green)}.primary:hover{background:#075749}.hintbtn{background:#fff7e6;border-color:#e4c487;color:var(--orange)}.hintbtn:disabled{opacity:.6}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-bottom:14px}.stat{background:white;border:1px solid var(--border);border-radius:14px;padding:11px 12px}.stat span{font-size:12px;color:var(--muted);font-weight:650;display:block}.stat strong{font-size:23px;font-variant-numeric:tabular-nums;color:var(--green)}.card{background:white;border:1px solid var(--border);border-radius:20px;box-shadow:0 6px 25px #0e392a09;padding:clamp(14px,3vw,24px)}.top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.category{font-size:13px;font-weight:700;color:var(--green);background:#e5f5ec;border-radius:8px;padding:6px 10px}.round{font-size:13px;color:var(--muted);font-weight:700}.game{display:grid;grid-template-columns:215px 1fr;gap:24px;align-items:center;margin-top:18px}.illustration{border-radius:16px;background:#edf6f1;min-height:215px;display:grid;place-items:center;position:relative;overflow:hidden}.drawing{position:relative;width:166px;height:176px;color:#527971}.beam{background:currentColor;position:absolute;border-radius:4px}.base{width:110px;height:5px;left:8px;top:163px}.post{width:5px;height:150px;left:28px;top:15px}.topbeam{width:94px;height:5px;left:28px;top:15px}.rope{width:3px;height:25px;left:119px;top:18px}.brace{width:42px;height:4px;left:28px;top:30px;transform:rotate(-45deg);transform-origin:left center}.part{position:absolute;background:#143f3c;border-radius:4px;opacity:0;transition:opacity .2s}.part.show{opacity:1}.head{width:33px;height:33px;border:4px solid #143f3c;border-radius:50%;background:none;left:104px;top:43px}.body{width:4px;height:48px;left:119px;top:75px}.arm1,.arm2{width:34px;height:4px;top:87px;transform-origin:left center;left:121px}.arm1{transform:rotate(145deg)}.arm2{transform:rotate(35deg)}.leg1,.leg2{width:35px;height:4px;left:121px;top:120px;transform-origin:left center}.leg1{transform:rotate(120deg)}.leg2{transform:rotate(60deg)}.challenge{min-width:0}.prompt{font-size:14px;color:var(--muted);font-weight:650}.word{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:5px;margin:14px 0 17px;min-height:48px}.wordblock{display:flex;flex-wrap:wrap;gap:4px;max-width:100%}.tile{width:clamp(21px,5.3vw,34px);height:43px;border-bottom:3px solid #9dbbb0;background:#f2f7f4;border-radius:6px 6px 2px 2px;display:grid;place-items:center;font-size:clamp(17px,4.5vw,23px);font-weight:800}.tile.revealed{border-color:var(--green);background:#e1f4e9;color:#065f46}.tile.missed{border-color:var(--red);background:#fce8e9;color:var(--red)}.lives{display:flex;align-items:center;gap:5px;flex-wrap:wrap}.dot{display:inline-block;width:17px;height:17px;background:#16866e;border-radius:50%}.dot.used{background:#e6d9db;position:relative}.dot.used:after{content:"×";color:var(--red);font-size:16px;line-height:16px;position:absolute;width:100%;text-align:center}.lives b{font-size:13px;color:var(--muted);margin-left:5px}.help{margin-top:16px;padding:12px 14px;background:#fff8e9;border-radius:12px;border:1px solid #efdfbb;color:#644411;font-size:15px}.help[hidden]{display:none}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.keyboard{display:grid;grid-template-columns:repeat(8,1fr);gap:7px;margin-top:19px}.key{min-width:0;min-height:48px;border:1px solid #cadaD1;border-radius:10px;background:#f5f8f6;color:var(--ink);font-weight:800;font-size:21px;padding:0;transition:background .12s,transform .12s}.key:not(:disabled):active{transform:scale(.94);background:#dceee5}.key.good{background:#d5f1e0;border-color:#7bb99b;color:#075d47}.key.bad{background:#fae3e5;border-color:#ebb2b9;color:#a02e43}.key:disabled:not(.good):not(.bad){opacity:.42}.feedback{min-height:24px;margin-top:12px;font-weight:650;color:var(--muted);font-size:14px}.feedback.good{color:var(--green)}.feedback.bad{color:var(--red)}.result{margin-top:14px;padding:15px;border-radius:13px;background:#e8f6ee;border:1px solid #b5e0c6}.result.loss{background:#fff0eb;border-color:#f1c5b7}.result[hidden]{display:none}.result h3{font-size:19px;margin-bottom:6px}.result p{margin-bottom:11px}.footer{text-align:center;color:var(--muted);font-size:12px;margin:18px 0 5px}.progress{height:5px;background:#e6eee9;border-radius:8px;margin-top:11px;overflow:hidden}.progress>div{height:100%;background:#20a37b;border-radius:8px;transition:width .25s}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}@media(max-width:600px){main{padding:12px}.game{grid-template-columns:1fr;gap:13px;margin-top:12px}.illustration{min-height:143px}.drawing{transform:scale(.75);height:176px;margin:-20px 0}.keyboard{grid-template-columns:repeat(6,1fr);gap:6px;margin-top:14px}.tile{height:37px}.word{margin:9px 0 12px}.stats .stat{padding:8px}.stat strong{font-size:20px}.toolbar{gap:8px}.secondary{padding:10px}.card{padding:13px}.key{min-height:45px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Χρώματα πλαισίων και ευδιάκριτη επιλογή κεφαλαίου */
+:root{--paper:#eef3ff;--ink:#17243f;--muted:#465574}
+body{background:linear-gradient(155deg,#e9eaff,#f6f9ff 55%,#e0f7f2);min-height:100vh}
+header{background:linear-gradient(110deg,#352080,#5131a6 58%,#274087);border-bottom-color:#b6a1ff}
+header small{color:#f0e9ff}
+.toolbar{align-items:center;padding:14px;gap:12px;background:#ffe394;border:2px solid #d59a11;border-radius:18px;box-shadow:0 4px 0 #e5ba53}
+.toolbar label{font-size:clamp(17px,4.5vw,21px);font-weight:850;color:#4f3100;margin-bottom:6px}
+.toolbar select{min-height:52px;padding:10px 38px 10px 12px;border:2px solid #875600;border-radius:10px;font-weight:750;color:#392800}
+.toolbar .secondary{background:#5030a0;color:white;border:2px solid #422487;align-self:end;min-height:52px}
+.stat{min-width:0;border-width:2px;border-color:var(--line);background:var(--tint)}
+.stat:nth-child(1){--tint:#d7eaff;--line:#7ba9ed;--tone:#163d81}
+.stat:nth-child(2){--tint:#d4f7df;--line:#73c894;--tone:#145730}
+.stat:nth-child(3){--tint:#f5dcff;--line:#c693ea;--tone:#5a247b}
+.stat span,.stat strong{color:var(--tone)}
+.card{border:2px solid #b2a1ed;box-shadow:0 7px 0 #d9d1f6}
+.category{background:#e2d6ff;color:#492687}
+.round{background:#e3edff;color:#234886;border-radius:8px;padding:6px 10px}
+.progress{background:#e6def9}.progress>div{background:#6744c3}
+.illustration{background:#dcd4ff;border:2px solid #b19cf0}
+.drawing{color:#644bac}.part{background:#422577}.head{background:none;border-color:#422577}
+.challenge{background:#e0f7ff;border:2px solid #84c9e2;border-radius:16px;padding:clamp(10px,2vw,16px)}
+.prompt,.lives b{color:#254c66}
+.tile{background:#fff;border-bottom-color:#528eb1}
+.help{background:#fff0c7;border-color:#d6aa52}
+.hintbtn{background:#ffd082;border-color:#bc791f;color:#5a3100;max-width:100%}
+.keyboard{padding:9px;border-radius:14px;background:#ebe3ff;border:1px solid #c2acef}
+.key{color:#3d247a;background:#fff;border-color:#a68bdc}
+.key:not(:disabled):hover{background:#e6dbff}
+.result{border-width:2px}
+button:focus-visible,select:focus-visible{outline-color:#48268f}
+.toolbar .secondary:focus-visible{outline-color:#38205f}
+@media(max-width:600px){
+ .toolbar{display:grid;grid-template-columns:1fr;padding:11px;gap:8px}
+ .field{min-width:0}
+ .toolbar .secondary{min-height:46px}
+ .challenge{grid-row:1}
+ .illustration{min-height:106px}
+ .drawing{transform:scale(.60);margin:-36px 0}
+ .keyboard{padding:6px}
+}
+
+.toolbar{background:#ffcf47;border-color:#985e00;box-shadow:0 4px 0 #d9a022}
+.toolbar select{min-height:56px;background:#fffdf5;border-color:#684000;color:#362200;cursor:pointer}
+.toolbar .secondary{background:#fff3c2;color:#583900;border-color:#a66b08;min-height:48px}
+.toolbar .secondary:hover{background:#fff}
+.illustration{background:#ffe0ef;border-color:#d994b8}
+.drawing{color:#98416e}.part{background:#6f2350}.head{background:none;border-color:#6f2350}
+.challenge{background:#dcf6ff;border-color:#6abbd3}
+.keyboard{background:#e2d7ff;border-color:#a58adf}
+@media(max-width:600px){.toolbar .secondary{justify-self:end}.toolbar select{padding-inline-end:12px}}
+</style>
+</head>
+<body>
+<header><small>Μαθαίνω &amp; Εξασκούμαι · Βιολογία Α΄ Λυκείου</small><h1>🧬 Κρεμάλα Βιολογίας</h1></header>
+<main>
+<div class="toolbar"><div class="field"><label for="category">Διάλεξε κεφάλαιο</label><select id="category"><option value="all">Όλα τα κεφάλαια</option><option value="cells">Κύτταρα και ιστοί</option><option value="blood">Κυκλοφορικό σύστημα</option><option value="nerves">Νευρικό σύστημα</option><option value="repro">Αναπαραγωγή</option></select></div><button id="restart" class="secondary">↻ Νέο παιχνίδι</button></div>
+<div class="stats"><div class="stat"><span>Βαθμολογία</span><strong id="score">0</strong></div><div class="stat"><span>Σωστές λέξεις</span><strong id="wins">0/10</strong></div><div class="stat"><span>Ρεκόρ</span><strong id="best">0</strong></div></div>
+<section class="card" aria-label="Παιχνίδι κρεμάλας">
+<div class="top"><span id="topic" class="category"></span><span id="round" class="round">Λέξη 1 από 10</span></div><div class="progress" aria-hidden="true"><div id="progress"></div></div>
+<div class="game">
+<div class="illustration" aria-hidden="true"><div class="drawing"><div class="beam base"></div><div class="beam post"></div><div class="beam topbeam"></div><div class="beam rope"></div><div class="beam brace"></div><div class="part head"></div><div class="part body"></div><div class="part arm1"></div><div class="part arm2"></div><div class="part leg1"></div><div class="part leg2"></div></div></div>
+<div class="challenge"><p class="prompt">Βρες τη λέξη της Βιολογίας</p><div id="word" class="word" aria-label="Κρυμμένη λέξη"></div><div id="lives" class="lives"></div><div id="help" class="help" hidden></div><div class="actions"><button id="hint" class="hintbtn">💡 Υπόδειξη (−20 πόντοι)</button></div></div>
+</div>
+<div id="keyboard" class="keyboard" aria-label="Ελληνικό πληκτρολόγιο"></div>
+<p id="feedback" class="feedback" aria-live="polite">Διάλεξε ένα γράμμα. Έχεις 6 ευκαιρίες για λάθος.</p>
+<div id="result" class="result" hidden><h3 id="resultTitle"></h3><p id="explanation"></p><button id="next" class="primary">Επόμενη λέξη →</button></div>
+</section>
+<p class="footer">Εσπερινό ΕΠΑΛ Πλατανιά · Εκπαιδευτικό παιχνίδι</p>
+</main>
+<script>
+"use strict";
+const categories={cells:"Κύτταρα και ιστοί",blood:"Κυκλοφορικό σύστημα",nerves:"Νευρικό σύστημα",repro:"Αναπαραγωγή"};
+// Λέξη, υπόδειξη, σύντομη επεξήγηση.
+const entries={
+cells:[
+["ΚΥΤΤΑΡΟ","Η μικρότερη μονάδα της ζωής.","Το κύτταρο είναι η βασική δομική και λειτουργική μονάδα των οργανισμών."],
+["ΠΥΡΗΝΑΣ","Εδώ βρίσκεται το μεγαλύτερο μέρος του DNA του ανθρώπινου κυττάρου.","Ο πυρήνας περιέχει το γενετικό υλικό και συμμετέχει στον έλεγχο των λειτουργιών του κυττάρου."],
+["ΜΕΜΒΡΑΝΗ","Περιβάλλει το κύτταρο.","Η κυτταρική μεμβράνη διαχωρίζει το κύτταρο από το περιβάλλον και ρυθμίζει την είσοδο και την έξοδο ουσιών."],
+["ΙΣΤΟΣ","Ομάδα κυττάρων με κοινή λειτουργία.","Ένας ιστός αποτελείται από κύτταρα που συνεργάζονται για συγκεκριμένες λειτουργίες."],
+["ΟΡΓΑΝΟ","Αποτελείται από διαφορετικούς ιστούς.","Η καρδιά είναι παράδειγμα οργάνου: περιέχει διαφορετικούς ιστούς που συνεργάζονται."],
+["ΝΕΥΡΙΚΟΣ","Είναι ο ιστός που μεταφέρει πληροφορίες.","Ο νευρικός ιστός περιέχει νευρώνες και νευρογλοιακά κύτταρα."],
+["ΜΥΙΚΟΣ","Χάρη σε αυτόν τον ιστό κινούμαστε.","Ο μυϊκός ιστός έχει κύτταρα που μπορούν να συσπώνται."],
+["ΕΠΙΘΗΛΙΟ","Καλύπτει επιφάνειες και κοιλότητες του σώματος.","Ο επιθηλιακός ιστός προστατεύει επιφάνειες και μπορεί να απορροφά ή να εκκρίνει ουσίες."],
+["ΚΥΤΤΑΡΟΠΛΑΣΜΑ","Βρίσκεται στο εσωτερικό του κυττάρου, έξω από τον πυρήνα.","Στο κυτταρόπλασμα βρίσκονται οργανίδια και πραγματοποιούνται πολλές χημικές διεργασίες."],
+["ΣΥΝΔΕΤΙΚΟΣ","Στηρίζει και συνδέει άλλους ιστούς.","Ο συνδετικός ιστός στηρίζει, συνδέει και προστατεύει δομές του σώματος."],
+["ΜΙΤΟΧΟΝΔΡΙΟ","Μικρή δομή που βοηθά το κύτταρο να αξιοποιήσει την ενέργεια της τροφής","Εκεί πραγματοποιείται μεγάλο μέρος της κυτταρικής αναπνοής."],
+["ΣΚΕΛΕΤΟΣ","Όλα τα οστά μας μαζί","Στηρίζει το σώμα και προστατεύει όργανα."],
+["ΜΥΣ","Μας βοηθά να κινήσουμε το χέρι","Όταν συσπάται μπορεί να τραβήξει τα οστά στα οποία συνδέεται."],
+["ΔΕΡΜΑ","Καλύπτει το σώμα μας","Προστατεύει το εσωτερικό του σώματος και μας βοηθά να αισθανόμαστε το άγγιγμα."],
+["ΟΣΤΟ","Σκληρό μέρος του σκελετού","Τα οστά στηρίζουν το σώμα και προστατεύουν όργανα."],
+["ΧΟΝΔΡΟΣ","Εύκαμπτος ιστός στο εξωτερικό αυτί","Υπάρχει επίσης στις αρθρώσεις και βοηθά στην ομαλή κίνηση."],
+["ΛΙΠΟΣ","Το σώμα το αποθηκεύει ως απόθεμα ενέργειας","Ο λιπώδης ιστός βοηθά και στη θερμομόνωση."],
+["ΠΡΩΤΕΙΝΗ","Θρεπτικό συστατικό που βρίσκεις στα αυγά και στις φακές","Οι πρωτεΐνες είναι δομικά συστατικά και κάνουν πολλές δουλειές στα κύτταρα."],
+["ΓΟΝΙΔΙΟ","Τμήμα του DNA που περιέχει βιολογικές πληροφορίες","Οι πληροφορίες του χρησιμοποιούνται για κάποια λειτουργία ή χαρακτηριστικό."],
+["ΧΡΩΜΟΣΩΜΑ","Δομή που αποτελείται από DNA και πρωτεΐνες","Πάνω του βρίσκονται πολλά γονίδια."],
+["ΔΙΑΙΡΕΣΗ","Όταν ένα κύτταρο δίνει νέα κύτταρα","Βοηθά στην ανάπτυξη και στην αντικατάσταση φθαρμένων κυττάρων."],
+["ΡΙΒΟΣΩΜΑ","Μικρή δομή του κυττάρου που φτιάχνει πρωτεΐνες","Χρησιμοποιεί πληροφορίες που προέρχονται από το DNA."]
+],
+blood:[
+["ΚΑΡΔΙΑ","Η αντλία του κυκλοφορικού συστήματος.","Η καρδιά προωθεί το αίμα προς τους πνεύμονες και το υπόλοιπο σώμα."],
+["ΑΡΤΗΡΙΑ","Μεταφέρει αίμα μακριά από την καρδιά.","Οι αρτηρίες οδηγούν το αίμα από την καρδιά προς τα όργανα ή τους πνεύμονες."],
+["ΦΛΕΒΑ","Μεταφέρει αίμα προς την καρδιά.","Οι φλέβες επιστρέφουν το αίμα στην καρδιά."],
+["ΤΡΙΧΟΕΙΔΗ","Πολύ λεπτά αγγεία, όπου ανταλλάσσονται ουσίες.","Στα τριχοειδή αγγεία γίνεται ανταλλαγή ουσιών μεταξύ αίματος και ιστών."],
+["ΠΛΑΣΜΑ","Το υγρό μέρος του αίματος.","Το πλάσμα μεταφέρει θρεπτικές και άλλες διαλυμένες ουσίες."],
+["ΑΙΜΟΣΦΑΙΡΙΝΗ","Πρωτεΐνη που μεταφέρει οξυγόνο.","Η αιμοσφαιρίνη βρίσκεται στα ερυθρά αιμοσφαίρια και δεσμεύει οξυγόνο."],
+["ΑΙΜΟΠΕΤΑΛΙΑ","Βοηθούν να σταματήσει η αιμορραγία.","Τα αιμοπετάλια συμμετέχουν στον σχηματισμό του θρόμβου."],
+["ΛΕΥΚΟΚΥΤΤΑΡΑ","Συμμετέχουν στην άμυνα του οργανισμού.","Τα λευκά αιμοσφαίρια μας προστατεύουν από λοιμώξεις και άλλες απειλές."],
+["ΒΑΛΒΙΔΑ","Εμποδίζει την αντίστροφη ροή του αίματος.","Οι καρδιακές βαλβίδες βοηθούν το αίμα να κινείται προς τη σωστή κατεύθυνση."],
+["ΠΙΕΣΗ","Η δύναμη ανά μονάδα επιφάνειας που ασκεί το αίμα στα τοιχώματα.","Η αρτηριακή πίεση εκφράζει την πίεση του αίματος στα τοιχώματα των αρτηριών."],
+["ΣΦΥΓΜΟΣ","Τον αισθάνεσαι στον καρπό όταν βάλεις τα δάχτυλα","Είναι το κύμα που περνά στις αρτηρίες σε κάθε παλμό της καρδιάς."],
+["ΟΞΥΓΟΝΟ","Αέριο από τον αέρα που μεταφέρει το αίμα στους ιστούς","Τα περισσότερα κύτταρά μας το χρησιμοποιούν για να πάρουν ενέργεια από θρεπτικές ουσίες."],
+["ΠΝΕΥΜΟΝΕΣ","Τα δύο όργανα που γεμίζουν αέρα όταν εισπνέουμε","Εκεί γίνεται ανταλλαγή οξυγόνου και διοξειδίου του άνθρακα με το αίμα."],
+["ΚΟΛΠΟΣ","Ένας από τους πάνω χώρους της καρδιάς","Δέχεται αίμα που φτάνει στην καρδιά από φλέβες."],
+["ΚΟΙΛΙΑ","Ένας από τους κάτω χώρους της καρδιάς","Σπρώχνει το αίμα προς τους πνεύμονες ή προς το υπόλοιπο σώμα."],
+["ΑΟΡΤΗ","Η μεγαλύτερη αρτηρία του σώματος","Μεταφέρει αίμα από την αριστερή κοιλία ώστε να φτάσει στους ιστούς."],
+["ΑΓΓΕΙΟ","Σωληνάκι μέσα στο οποίο κυκλοφορεί αίμα","Αρτηρίες, φλέβες και τριχοειδή είναι τύποι αιμοφόρων αγγείων."],
+["ΠΗΞΗ","Διαδικασία που βοηθά να σταματήσει το αίμα από ένα κόψιμο","Σχηματίζει ένα πλέγμα που βοηθά στο κλείσιμο του τραύματος."],
+["ΘΡΟΜΒΟΣ","Μάζα από αίμα που έχει πήξει","Μπορεί να βοηθήσει στο κλείσιμο τραύματος ή να φράξει ένα αγγείο."],
+["ΣΥΣΤΟΛΗ","Η φάση που ο καρδιακός μυς σφίγγει","Όταν συσπώνται οι κοιλίες, στέλνουν αίμα στις αρτηρίες."],
+["ΚΥΚΛΟΦΟΡΙΑ","Η συνεχής πορεία του αίματος στο σώμα","Μεταφέρει ουσίες στους ιστούς και απομακρύνει άλλες από αυτούς."],
+["ΜΕΤΑΓΓΙΣΗ","Χορήγηση αίματος ή μέρους του σε ασθενή","Πριν γίνει ελέγχεται η συμβατότητα με το αίμα του ασθενούς."]
+],
+nerves:[
+["ΝΕΥΡΩΝΑΣ","Ειδικευμένο κύτταρο του νευρικού συστήματος.","Ο νευρώνας δέχεται και μεταδίδει νευρικά σήματα."],
+["ΔΕΝΔΡΙΤΕΣ","Διακλαδώσεις που συνήθως δέχονται σήματα.","Οι δενδρίτες μεταφέρουν συνήθως σήματα προς το κυτταρικό σώμα του νευρώνα."],
+["ΝΕΥΡΑΞΟΝΑΣ","Μακριά προέκταση ενός νευρώνα.","Ο νευράξονας μεταφέρει νευρικές ώσεις προς άλλους νευρώνες ή κύτταρα."],
+["ΣΥΝΑΨΗ","Σημείο επικοινωνίας ανάμεσα σε κύτταρα.","Στη σύναψη μεταδίδεται ένα σήμα από έναν νευρώνα σε ένα άλλο κύτταρο."],
+["ΕΓΚΕΦΑΛΟΣ","Το βασικό κέντρο επεξεργασίας πληροφοριών.","Ο εγκέφαλος συντονίζει σύνθετες λειτουργίες όπως η σκέψη, η μνήμη και η κίνηση."],
+["ΠΑΡΕΓΚΕΦΑΛΙΔΑ","Βοηθά στην ισορροπία και στον συντονισμό.","Η παρεγκεφαλίδα συμβάλλει στην ακρίβεια των κινήσεων και στην ισορροπία."],
+["ΝΩΤΙΑΙΟΣ ΜΥΕΛΟΣ","Βρίσκεται μέσα στη σπονδυλική στήλη.","Ο νωτιαίος μυελός μεταφέρει σήματα και συμμετέχει σε αντανακλαστικές αντιδράσεις."],
+["ΑΝΤΑΝΑΚΛΑΣΤΙΚΟ","Γρήγορη, αυτόματη αντίδραση σε ερέθισμα.","Για παράδειγμα, τραβάμε το χέρι μας όταν αγγίξουμε κάτι πολύ ζεστό."],
+["ΝΕΥΡΟ","Δέσμη νευρικών ινών.","Ένα νεύρο μεταφέρει πληροφορίες ανάμεσα στο κεντρικό νευρικό σύστημα και διάφορα μέρη του σώματος."],
+["ΕΡΕΘΙΣΜΑ","Μια αλλαγή που μπορεί να γίνει αντιληπτή από έναν υποδοχέα.","Ένα ερέθισμα, όπως το φως ή η ζέστη, μπορεί να προκαλέσει απόκριση."],
+["ΟΡΑΣΗ","Η αίσθηση με την οποία διαβάζεις μια πινακίδα","Τα μάτια δέχονται φως και ο εγκέφαλος επεξεργάζεται τα σήματα."],
+["ΑΚΟΗ","Χάρη σε αυτή ακούς μουσική","Το αυτί μετατρέπει δονήσεις σε σήματα που φτάνουν στον εγκέφαλο."],
+["ΑΦΗ","Η αίσθηση που σε βοηθά να ξεχωρίσεις το λείο από το τραχύ","Υποδοχείς στο δέρμα αντιλαμβάνονται ερεθίσματα όπως πίεση και δόνηση."],
+["ΓΕΥΣΗ","Σε βοηθά να καταλάβεις αν κάτι είναι γλυκό ή αλμυρό","Υποδοχείς στη γλώσσα στέλνουν πληροφορίες στον εγκέφαλο."],
+["ΟΣΦΡΗΣΗ","Η αίσθηση με την οποία καταλαβαίνεις μια μυρωδιά","Υποδοχείς στη μύτη ανιχνεύουν ουσίες στον αέρα."],
+["ΜΝΗΜΗ","Χάρη σε αυτή θυμάσαι το όνομα ενός φίλου","Μας επιτρέπει να διατηρούμε και να ανακαλούμε πληροφορίες."],
+["ΠΟΝΟΣ","Το νιώθεις αν χτυπήσεις το δάχτυλό σου","Μπορεί να μας ειδοποιήσει για τραυματισμό."],
+["ΥΠΝΟΣ","Συνήθως γίνεται τη νύχτα και μας ξεκουράζει","Στη διάρκειά του ο εγκέφαλος παραμένει ενεργός."],
+["ΣΥΝΤΟΝΙΣΜΟΣ","Η συνεργασία των κινήσεων για να πιάσεις μια μπάλα","Ο εγκέφαλος συνδυάζει πληροφορίες από τις αισθήσεις και ελέγχει τους μυς."],
+["ΝΕΥΡΙΚΟ ΣΗΜΑ","Μήνυμα που ταξιδεύει κατά μήκος ενός νευρώνα","Επιτρέπει τη μεταφορά πληροφοριών στο νευρικό σύστημα."],
+["ΑΝΤΙΔΡΑΣΗ","Αυτό που κάνεις ως απάντηση σε ένα ερέθισμα","Για παράδειγμα, γυρίζεις το κεφάλι όταν ακούσεις έναν θόρυβο."],
+["ΚΟΡΗ","Το μαύρο άνοιγμα στο κέντρο του ματιού","Μικραίνει στο έντονο φως και μεγαλώνει στο σκοτάδι."]
+],
+repro:[
+["ΩΑΡΙΟ","Το γυναικείο γεννητικό κύτταρο.","Το ωάριο μπορεί να ενωθεί με ένα σπερματοζωάριο κατά τη γονιμοποίηση."],
+["ΣΠΕΡΜΑΤΟΖΩΑΡΙΟ","Το ανδρικό γεννητικό κύτταρο.","Το σπερματοζωάριο μεταφέρει γενετικό υλικό και μπορεί να γονιμοποιήσει το ωάριο."],
+["ΓΟΝΙΜΟΠΟΙΗΣΗ","Η ένωση των δύο γεννητικών κυττάρων.","Η γονιμοποίηση δημιουργεί το ζυγωτό."],
+["ΖΥΓΩΤΟ","Το πρώτο κύτταρο μετά τη γονιμοποίηση.","Το ζυγωτό διαιρείται και από αυτό αρχίζει η ανάπτυξη του νέου οργανισμού."],
+["ΩΟΘΗΚΗ","Όργανο που παράγει ωάρια και ορμόνες.","Οι ωοθήκες συμμετέχουν στην παραγωγή ωαρίων και ορμονών."],
+["ΜΗΤΡΑ","Το όργανο όπου αναπτύσσεται το έμβρυο.","Στη μήτρα πραγματοποιείται η ανάπτυξη του εμβρύου κατά την εγκυμοσύνη."],
+["ΠΛΑΚΟΥΝΤΑΣ","Επιτρέπει την ανταλλαγή ουσιών μεταξύ μητέρας και εμβρύου.","Ο πλακούντας επιτρέπει τη μεταφορά οξυγόνου, θρεπτικών ουσιών και άλλων ουσιών."],
+["ΕΜΒΡΥΟ","Ο νέος οργανισμός στα πρώτα στάδια της ανάπτυξης.","Το έμβρυο αναπτύσσεται από το γονιμοποιημένο ωάριο με κυτταρικές διαιρέσεις και διαφοροποίηση."],
+["ΩΟΡΡΗΞΙΑ","Η απελευθέρωση ωαρίου από την ωοθήκη.","Η ωορρηξία είναι στάδιο του αναπαραγωγικού κύκλου."],
+["ΟΡΧΕΙΣ","Όργανα που παράγουν σπερματοζωάρια.","Οι όρχεις παράγουν σπερματοζωάρια και τεστοστερόνη."],
+["ΕΓΚΥΜΟΣΥΝΗ","Το διάστημα που αναπτύσσεται το έμβρυο μέσα στη μήτρα","Αρχίζει με την εγκατάσταση του αναπτυσσόμενου εμβρύου στη μήτρα."],
+["ΓΕΝΝΗΣΗ","Όταν το μωρό βγαίνει από το σώμα της μητέρας","Σηματοδοτεί την έναρξη της ζωής του παιδιού έξω από τη μήτρα."],
+["ΤΟΚΕΤΟΣ","Η διαδικασία με την οποία γεννιέται το μωρό","Στον κολπικό τοκετό οι συσπάσεις της μήτρας βοηθούν την έξοδο του μωρού."],
+["ΟΜΦΑΛΙΟΣ ΛΩΡΟΣ","Συνδέει το έμβρυο με τον πλακούντα","Μέσα του περνούν αιμοφόρα αγγεία του εμβρύου."],
+["ΣΑΛΠΙΓΓΑ","Σωλήνας όπου συνήθως συναντιούνται ωάριο και σπερματοζωάριο","Μέσω αυτής κινείται το ωάριο προς τη μήτρα."],
+["ΤΡΑΧΗΛΟΣ","Το χαμηλότερο και στενότερο τμήμα της μήτρας","Συνδέει τη μήτρα με τον κόλπο."],
+["ΗΒΗ","Το στάδιο της εφηβείας με αλλαγές στο σώμα λόγω ορμονών","Τότε ωριμάζει το αναπαραγωγικό σύστημα."],
+["ΟΡΜΟΝΗ","Χημικό μήνυμα που μπορεί να ταξιδεύει με το αίμα","Ορισμένες ορμόνες ρυθμίζουν τη λειτουργία του αναπαραγωγικού συστήματος."],
+["ΤΕΣΤΟΣΤΕΡΟΝΗ","Ορμόνη που παράγεται κυρίως στους όρχεις","Συμμετέχει στις αλλαγές της ήβης και στην αναπαραγωγική λειτουργία."],
+["ΟΙΣΤΡΟΓΟΝΑ","Ομάδα ορμονών που παράγονται κυρίως στις ωοθήκες","Συμμετέχουν στις αλλαγές της ήβης και στη ρύθμιση του κύκλου."],
+["ΕΜΜΗΝΟΣ ΡΥΣΗ","Η περίοδος","Αποβάλλεται μέρος του εσωτερικού στρώματος της μήτρας μαζί με αίμα."],
+["ΔΙΔΥΜΑ","Δύο παιδιά από την ίδια εγκυμοσύνη","Μπορεί να προέρχονται από ένα γονιμοποιημένο ωάριο ή από δύο διαφορετικά."]
+]
+};
+const alphabet=[..."ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩ"];
+const $=id=>document.getElementById(id);
+let deck=[],idx=0,score=0,wins=0,guessed=new Set(),errors=0,hintUsed=false,done=false,best=0;
+try{best=Math.max(0,Number(localStorage.getItem("kremala-bio-best"))||0)}catch{}
+const normalize=s=>s.toLocaleUpperCase("el").normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function current(){return deck[idx]}
+function stats(){$("score").textContent=score;$("wins").textContent=wins+"/"+deck.length;$("best").textContent=best;$("round").textContent="Λέξη "+(idx+1)+" από "+deck.length;$("progress").style.width=((idx+(done?1:0))/deck.length*100)+"%"}
+function start(){const cat=$("category").value;deck=shuffle(Object.entries(entries).flatMap(([k,arr])=>(cat==="all"||k===cat)?arr.map(e=>({cat:k,word:e[0],hint:e[1],info:e[2]})):[])).slice(0,10);idx=0;score=0;wins=0;newWord()}
+function newWord(){guessed=new Set;errors=0;hintUsed=false;done=false;$("topic").textContent=categories[current().cat];$("hint").disabled=false;$("help").hidden=true;$("result").hidden=true;$("result").className="result";$("feedback").textContent="Διάλεξε ένα γράμμα. Έχεις 6 ευκαιρίες για λάθος.";$("feedback").className="feedback";render()}
+function render(){
+ const w=$("word");w.replaceChildren();
+ for(const group of current().word.split(" ")){const block=document.createElement("div");block.className="wordblock";for(const ch of group){const t=document.createElement("span");t.className="tile";const found=guessed.has(ch);t.textContent=found||done?ch:"";if(found)t.classList.add("revealed");else if(done)t.classList.add("missed");block.append(t)}w.append(block)}
+ w.setAttribute("aria-label",current().word.split("").map(c=>c===" "?", ":guessed.has(c)||done?c:"κενό").join(" "));
+ $("lives").replaceChildren();for(let i=0;i<6;i++){const dot=document.createElement("span");dot.className="dot"+(i<errors?" used":"");dot.setAttribute("aria-hidden","true");$("lives").append(dot)}const l=document.createElement("b");l.textContent=(6-errors)+" / 6 ευκαιρίες";$("lives").append(l);
+ document.querySelectorAll(".part").forEach((el,i)=>el.classList.toggle("show",i<errors));
+ for(const b of $("keyboard").children){const ch=b.dataset.letter;const used=guessed.has(ch);b.disabled=done||used;b.className="key"+(used?(current().word.includes(ch)?" good":" bad"):"");b.setAttribute("aria-label",ch+(used?(current().word.includes(ch)?", σωστό":", λάθος"):""))}
+ stats();
+}
+function choose(ch){if(done||!alphabet.includes(ch)||guessed.has(ch))return;guessed.add(ch);const correct=current().word.includes(ch);if(!correct)errors++;$("feedback").className="feedback "+(correct?"good":"bad");$("feedback").textContent=correct?"Σωστά! Υπάρχει το "+ch+".":"Δεν υπάρχει το "+ch+".";const solved=[...current().word].every(c=>c===" "||guessed.has(c));if(solved||errors>=6)finish(solved);else render()}
+function finish(won){done=true;let points=0;if(won){wins++;points=Math.max(0,100-10*errors-(hintUsed?20:0));score+=points}if(score>best){best=score;try{localStorage.setItem("kremala-bio-best",String(best))}catch{}}
+ $("hint").disabled=true;$("result").hidden=false;$("result").className="result"+(won?"":" loss");$("resultTitle").textContent=won?"Μπράβο! +"+points+" πόντοι":"Η λέξη ήταν: "+current().word;$("explanation").textContent=current().info;$("next").textContent=idx===deck.length-1?"Δες το αποτέλεσμα →":"Επόμενη λέξη →";$("feedback").textContent=won?"Βρήκες τη λέξη!":"Δεν πειράζει. Μαθαίνουμε και από τα λάθη!";$("feedback").className="feedback "+(won?"good":"bad");render()}
+$("hint").onclick=()=>{if(done||hintUsed)return;hintUsed=true;$("help").hidden=false;$("help").textContent=current().hint;$("hint").disabled=true};
+$("next").onclick=()=>{if(!done)return;if(idx+1<deck.length){idx++;newWord()}else{$("resultTitle").textContent="Τέλος παιχνιδιού!";$("explanation").textContent="Βρήκες "+wins+" από "+deck.length+" λέξεις. Συνολική βαθμολογία: "+score+" πόντοι."; $("next").textContent="Παίξε ξανά ↻";$("next").onclick=()=>{start();$("next").onclick=nextWord}}};
+const nextWord=$("next").onclick;
+$("restart").onclick=()=>{start();$("next").onclick=nextWord};
+$("category").onchange=()=>{start();$("next").onclick=nextWord};
+for(const ch of alphabet){const b=document.createElement("button");b.type="button";b.className="key";b.dataset.letter=ch;b.textContent=ch;b.onclick=()=>choose(ch);$("keyboard").append(b)}
+document.addEventListener("keydown",e=>{if(e.ctrlKey||e.altKey||e.metaKey||e.target.tagName==="SELECT")return;const ch=normalize(e.key);if(alphabet.includes(ch)){e.preventDefault();choose(ch)}});
+start();
+</script>
+</body></html>

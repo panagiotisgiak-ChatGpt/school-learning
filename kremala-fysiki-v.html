@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Κρεμάλα Φυσικής Β΄ | Μαθαίνω &amp; Εξασκούμαι</title>
+<style>
+:root{color-scheme:light;--ink:#172e32;--muted:#627579;--green:#066b58;--green2:#008b6d;--paper:#f3f7f5;--border:#dce7e1;--red:#af3747;--orange:#965018}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,select{font:inherit}button{cursor:pointer;touch-action:manipulation}button:focus-visible,select:focus-visible{outline:3px solid #e8a34c;outline-offset:3px}button:disabled{cursor:default}header{background:#123d39;color:#fff;padding:19px max(16px,calc((100vw - 850px)/2));border-bottom:5px solid #75cba9}header small{display:block;color:#a6e7d0;font-weight:650}h1{font-size:clamp(25px,5.5vw,36px);margin:4px 0 0;letter-spacing:-.7px}main{max-width:850px;margin:auto;padding:16px}h2,h3,p{margin:0}.toolbar{display:flex;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:16px}.field{flex:1;min-width:180px}label{display:block;font-weight:650;font-size:13px;margin:0 0 5px;color:var(--muted)}select{width:100%;background:white;color:var(--ink);border:1px solid #adc4b9;border-radius:12px;padding:12px;min-height:48px}.secondary,.primary,.hintbtn{min-height:46px;border-radius:12px;padding:10px 15px;font-weight:750;border:1px solid #b5c9bf;background:white;color:var(--green)}.primary{background:var(--green);color:white;border-color:var(--green)}.primary:hover{background:#075749}.hintbtn{background:#fff7e6;border-color:#e4c487;color:var(--orange)}.hintbtn:disabled{opacity:.6}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-bottom:14px}.stat{background:white;border:1px solid var(--border);border-radius:14px;padding:11px 12px}.stat span{font-size:12px;color:var(--muted);font-weight:650;display:block}.stat strong{font-size:23px;font-variant-numeric:tabular-nums;color:var(--green)}.card{background:white;border:1px solid var(--border);border-radius:20px;box-shadow:0 6px 25px #0e392a09;padding:clamp(14px,3vw,24px)}.top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.category{font-size:13px;font-weight:700;color:var(--green);background:#e5f5ec;border-radius:8px;padding:6px 10px}.round{font-size:13px;color:var(--muted);font-weight:700}.game{display:grid;grid-template-columns:215px 1fr;gap:24px;align-items:center;margin-top:18px}.illustration{border-radius:16px;background:#edf6f1;min-height:215px;display:grid;place-items:center;position:relative;overflow:hidden}.drawing{position:relative;width:166px;height:176px;color:#527971}.beam{background:currentColor;position:absolute;border-radius:4px}.base{width:110px;height:5px;left:8px;top:163px}.post{width:5px;height:150px;left:28px;top:15px}.topbeam{width:94px;height:5px;left:28px;top:15px}.rope{width:3px;height:25px;left:119px;top:18px}.brace{width:42px;height:4px;left:28px;top:30px;transform:rotate(-45deg);transform-origin:left center}.part{position:absolute;background:#143f3c;border-radius:4px;opacity:0;transition:opacity .2s}.part.show{opacity:1}.head{width:33px;height:33px;border:4px solid #143f3c;border-radius:50%;background:none;left:104px;top:43px}.body{width:4px;height:48px;left:119px;top:75px}.arm1,.arm2{width:34px;height:4px;top:87px;transform-origin:left center;left:121px}.arm1{transform:rotate(145deg)}.arm2{transform:rotate(35deg)}.leg1,.leg2{width:35px;height:4px;left:121px;top:120px;transform-origin:left center}.leg1{transform:rotate(120deg)}.leg2{transform:rotate(60deg)}.challenge{min-width:0}.prompt{font-size:14px;color:var(--muted);font-weight:650}.word{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:5px;margin:14px 0 17px;min-height:48px}.wordblock{display:flex;flex-wrap:wrap;gap:4px;max-width:100%}.tile{width:clamp(21px,5.3vw,34px);height:43px;border-bottom:3px solid #9dbbb0;background:#f2f7f4;border-radius:6px 6px 2px 2px;display:grid;place-items:center;font-size:clamp(17px,4.5vw,23px);font-weight:800}.tile.revealed{border-color:var(--green);background:#e1f4e9;color:#065f46}.tile.missed{border-color:var(--red);background:#fce8e9;color:var(--red)}.lives{display:flex;align-items:center;gap:5px;flex-wrap:wrap}.dot{display:inline-block;width:17px;height:17px;background:#16866e;border-radius:50%}.dot.used{background:#e6d9db;position:relative}.dot.used:after{content:"×";color:var(--red);font-size:16px;line-height:16px;position:absolute;width:100%;text-align:center}.lives b{font-size:13px;color:var(--muted);margin-left:5px}.help{margin-top:16px;padding:12px 14px;background:#fff8e9;border-radius:12px;border:1px solid #efdfbb;color:#644411;font-size:15px}.help[hidden]{display:none}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.keyboard{display:grid;grid-template-columns:repeat(8,1fr);gap:7px;margin-top:19px}.key{min-width:0;min-height:48px;border:1px solid #cadaD1;border-radius:10px;background:#f5f8f6;color:var(--ink);font-weight:800;font-size:21px;padding:0;transition:background .12s,transform .12s}.key:not(:disabled):active{transform:scale(.94);background:#dceee5}.key.good{background:#d5f1e0;border-color:#7bb99b;color:#075d47}.key.bad{background:#fae3e5;border-color:#ebb2b9;color:#a02e43}.key:disabled:not(.good):not(.bad){opacity:.42}.feedback{min-height:24px;margin-top:12px;font-weight:650;color:var(--muted);font-size:14px}.feedback.good{color:var(--green)}.feedback.bad{color:var(--red)}.result{margin-top:14px;padding:15px;border-radius:13px;background:#e8f6ee;border:1px solid #b5e0c6}.result.loss{background:#fff0eb;border-color:#f1c5b7}.result[hidden]{display:none}.result h3{font-size:19px;margin-bottom:6px}.result p{margin-bottom:11px}.footer{text-align:center;color:var(--muted);font-size:12px;margin:18px 0 5px}.progress{height:5px;background:#e6eee9;border-radius:8px;margin-top:11px;overflow:hidden}.progress>div{height:100%;background:#20a37b;border-radius:8px;transition:width .25s}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}@media(max-width:600px){main{padding:12px}.game{grid-template-columns:1fr;gap:13px;margin-top:12px}.illustration{min-height:143px}.drawing{transform:scale(.75);height:176px;margin:-20px 0}.keyboard{grid-template-columns:repeat(6,1fr);gap:6px;margin-top:14px}.tile{height:37px}.word{margin:9px 0 12px}.stats .stat{padding:8px}.stat strong{font-size:20px}.toolbar{gap:8px}.secondary{padding:10px}.card{padding:13px}.key{min-height:45px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Χρώματα πλαισίων και ευδιάκριτη επιλογή κεφαλαίου */
+:root{--paper:#eef3ff;--ink:#17243f;--muted:#465574}
+body{background:linear-gradient(155deg,#e9eaff,#f6f9ff 55%,#e0f7f2);min-height:100vh}
+header{background:linear-gradient(110deg,#352080,#5131a6 58%,#274087);border-bottom-color:#b6a1ff}
+header small{color:#f0e9ff}
+.toolbar{align-items:center;padding:14px;gap:12px;background:#ffe394;border:2px solid #d59a11;border-radius:18px;box-shadow:0 4px 0 #e5ba53}
+.toolbar label{font-size:clamp(17px,4.5vw,21px);font-weight:850;color:#4f3100;margin-bottom:6px}
+.toolbar select{min-height:52px;padding:10px 38px 10px 12px;border:2px solid #875600;border-radius:10px;font-weight:750;color:#392800}
+.toolbar .secondary{background:#5030a0;color:white;border:2px solid #422487;align-self:end;min-height:52px}
+.stat{min-width:0;border-width:2px;border-color:var(--line);background:var(--tint)}
+.stat:nth-child(1){--tint:#d7eaff;--line:#7ba9ed;--tone:#163d81}
+.stat:nth-child(2){--tint:#d4f7df;--line:#73c894;--tone:#145730}
+.stat:nth-child(3){--tint:#f5dcff;--line:#c693ea;--tone:#5a247b}
+.stat span,.stat strong{color:var(--tone)}
+.card{border:2px solid #b2a1ed;box-shadow:0 7px 0 #d9d1f6}
+.category{background:#e2d6ff;color:#492687}
+.round{background:#e3edff;color:#234886;border-radius:8px;padding:6px 10px}
+.progress{background:#e6def9}.progress>div{background:#6744c3}
+.illustration{background:#dcd4ff;border:2px solid #b19cf0}
+.drawing{color:#644bac}.part{background:#422577}.head{background:none;border-color:#422577}
+.challenge{background:#e0f7ff;border:2px solid #84c9e2;border-radius:16px;padding:clamp(10px,2vw,16px)}
+.prompt,.lives b{color:#254c66}
+.tile{background:#fff;border-bottom-color:#528eb1}
+.help{background:#fff0c7;border-color:#d6aa52}
+.hintbtn{background:#ffd082;border-color:#bc791f;color:#5a3100;max-width:100%}
+.keyboard{padding:9px;border-radius:14px;background:#ebe3ff;border:1px solid #c2acef}
+.key{color:#3d247a;background:#fff;border-color:#a68bdc}
+.key:not(:disabled):hover{background:#e6dbff}
+.result{border-width:2px}
+button:focus-visible,select:focus-visible{outline-color:#48268f}
+.toolbar .secondary:focus-visible{outline-color:#38205f}
+@media(max-width:600px){
+ .toolbar{display:grid;grid-template-columns:1fr;padding:11px;gap:8px}
+ .field{min-width:0}
+ .toolbar .secondary{min-height:46px}
+ .challenge{grid-row:1}
+ .illustration{min-height:106px}
+ .drawing{transform:scale(.60);margin:-36px 0}
+ .keyboard{padding:6px}
+}
+
+.toolbar{background:#ffcf47;border-color:#985e00;box-shadow:0 4px 0 #d9a022}
+.toolbar select{min-height:56px;background:#fffdf5;border-color:#684000;color:#362200;cursor:pointer}
+.toolbar .secondary{background:#fff3c2;color:#583900;border-color:#a66b08;min-height:48px}
+.toolbar .secondary:hover{background:#fff}
+.illustration{background:#ffe0ef;border-color:#d994b8}
+.drawing{color:#98416e}.part{background:#6f2350}.head{background:none;border-color:#6f2350}
+.challenge{background:#dcf6ff;border-color:#6abbd3}
+.keyboard{background:#e2d7ff;border-color:#a58adf}
+@media(max-width:600px){.toolbar .secondary{justify-self:end}.toolbar select{padding-inline-end:12px}}
+</style>
+</head>
+<body>
+<header><small>Μαθαίνω &amp; Εξασκούμαι · Φυσική Β΄ Λυκείου</small><h1>⚡ Κρεμάλα Φυσικής Β΄</h1></header>
+<main>
+<div class="toolbar"><div class="field"><label for="category">Διάλεξε κεφάλαιο</label><select id="category"><option value="all">Όλα τα κεφάλαια</option><option value="charges">Δυνάμεις μεταξύ ηλεκτρικών φορτίων</option><option value="current">Συνεχές ηλεκτρικό ρεύμα</option></select></div><button id="restart" class="secondary">↻ Νέο παιχνίδι</button></div>
+<div class="stats"><div class="stat"><span>Βαθμολογία</span><strong id="score">0</strong></div><div class="stat"><span>Σωστές λέξεις</span><strong id="wins">0/10</strong></div><div class="stat"><span>Ρεκόρ</span><strong id="best">0</strong></div></div>
+<section class="card" aria-label="Παιχνίδι κρεμάλας">
+<div class="top"><span id="topic" class="category"></span><span id="round" class="round">Λέξη 1 από 10</span></div><div class="progress" aria-hidden="true"><div id="progress"></div></div>
+<div class="game">
+<div class="illustration" aria-hidden="true"><div class="drawing"><div class="beam base"></div><div class="beam post"></div><div class="beam topbeam"></div><div class="beam rope"></div><div class="beam brace"></div><div class="part head"></div><div class="part body"></div><div class="part arm1"></div><div class="part arm2"></div><div class="part leg1"></div><div class="part leg2"></div></div></div>
+<div class="challenge"><p class="prompt">Βρες τη λέξη της Φυσικής</p><div id="word" class="word" aria-label="Κρυμμένη λέξη"></div><div id="lives" class="lives"></div><div id="help" class="help" hidden></div><div class="actions"><button id="hint" class="hintbtn">💡 Υπόδειξη (−20 πόντοι)</button></div></div>
+</div>
+<div id="keyboard" class="keyboard" aria-label="Ελληνικό πληκτρολόγιο"></div>
+<p id="feedback" class="feedback" aria-live="polite">Διάλεξε ένα γράμμα. Έχεις 6 ευκαιρίες για λάθος.</p>
+<div id="result" class="result" hidden><h3 id="resultTitle"></h3><p id="explanation"></p><button id="next" class="primary">Επόμενη λέξη →</button></div>
+</section>
+<p class="footer">Εσπερινό ΕΠΑΛ Πλατανιά · Εκπαιδευτικό παιχνίδι</p>
+</main>
+<script>
+"use strict";
+const categories={"charges":"Δυνάμεις μεταξύ ηλεκτρικών φορτίων","current":"Συνεχές ηλεκτρικό ρεύμα"};
+const entries={
+charges:[
+["ΦΟΡΤΙΟ","Μπορεί να είναι θετικό ή αρνητικό","Είναι ιδιότητα της ύλης που συνδέεται με ηλεκτρικές δυνάμεις."],
+["ΗΛΕΚΤΡΟΝΙΟ","Μικρό σωματίδιο με αρνητικό φορτίο","Σε ένα μέταλλο ορισμένα ηλεκτρόνια μπορούν να κινηθούν μέσα στο υλικό."],
+["ΠΡΩΤΟΝΙΟ","Θετικό σωματίδιο στον πυρήνα","Το φορτίο του έχει ίδιο μέτρο με του ηλεκτρονίου και αντίθετο πρόσημο."],
+["ΝΕΥΤΡΟΝΙΟ","Σωματίδιο του πυρήνα χωρίς ηλεκτρικό φορτίο","Μαζί με τα πρωτόνια σχηματίζει τους περισσότερους ατομικούς πυρήνες."],
+["ΑΤΟΜΟ","Μικροσκοπική μονάδα ενός χημικού στοιχείου","Έχει πυρήνα και ηλεκτρόνια."],
+["ΠΥΡΗΝΑΣ","Το κέντρο του ατόμου","Εκεί βρίσκονται τα πρωτόνια και συνήθως τα νετρόνια."],
+["ΕΛΞΗ","Αυτό που κάνουν ένα θετικό και ένα αρνητικό φορτίο","Οι ηλεκτρικές δυνάμεις τα τραβούν το ένα προς το άλλο."],
+["ΑΠΩΘΗΣΗ","Δύο σώματα με όμοια φορτία σπρώχνονται μακριά","Ίδια πρόσημα σημαίνουν ηλεκτρική άπωση."],
+["ΘΕΤΙΚΟ","Το πρόσημο του φορτίου του πρωτονίου","Ένα αρχικά ουδέτερο σώμα αποκτά θετικό φορτίο όταν χάνει ηλεκτρόνια."],
+["ΑΡΝΗΤΙΚΟ","Το πρόσημο του φορτίου του ηλεκτρονίου","Ένα αρχικά ουδέτερο σώμα αποκτά αρνητικό φορτίο όταν κερδίζει ηλεκτρόνια."],
+["ΟΥΔΕΤΕΡΟ","Το συνολικό φορτίο του είναι μηδέν","Τα θετικά και τα αρνητικά φορτία του αλληλοαναιρούνται στο άθροισμα."],
+["ΚΟΥΛΟΜΠ","Η μονάδα του ηλεκτρικού φορτίου","Το σύμβολό της είναι C."],
+["ΑΠΟΣΤΑΣΗ","Πόσο απέχουν δύο φορτία","Για τα ίδια σημειακά φορτία, όσο μεγαλώνει τόσο μικραίνει η μεταξύ τους δύναμη."],
+["ΔΥΝΑΜΗ","Το τράβηγμα ή το σπρώξιμο ανάμεσα σε φορτία","Η ηλεκτρική δύναμη μπορεί να ασκείται από απόσταση."],
+["ΗΛΕΚΤΡΙΚΟ ΠΕΔΙΟ","Μέσα σε αυτό ένα φορτίο μπορεί να δεχτεί ηλεκτρική δύναμη","Ένα φορτίο δημιουργεί ηλεκτρικό πεδίο γύρω του."],
+["ΔΥΝΑΜΙΚΕΣ ΓΡΑΜΜΕΣ","Σχεδιασμένες γραμμές με βελάκια για το ηλεκτρικό πεδίο","Τα βελάκια δείχνουν τη φορά της δύναμης σε θετικό δοκιμαστικό φορτίο."],
+["ΔΟΚΙΜΑΣΤΙΚΟ ΦΟΡΤΙΟ","Μικρό θετικό φορτίο που μας βοηθά να εξετάσουμε το πεδίο","Η δύναμη πάνω του δείχνει τη φορά του πεδίου."],
+["ΣΗΜΕΙΑΚΟ ΦΟΡΤΙΟ","Το θεωρούμε σαν να βρίσκεται όλο σε ένα σημείο","Αυτό βοηθά όταν το μέγεθος του σώματος είναι πολύ μικρό σε σχέση με τις αποστάσεις."],
+["ΙΟΝ","Άτομο ή ομάδα ατόμων με φορτίο","Μπορεί να σχηματιστεί όταν το άτομο ή η ομάδα χάσει ή πάρει ηλεκτρόνια."],
+["ΗΛΕΚΤΡΙΣΗ","Όταν ένα σώμα αποκτά ηλεκτρικό φορτίο","Μπορεί να συμβεί όταν μεταφερθούν ηλεκτρόνια από ένα σώμα σε άλλο."],
+["ΤΡΙΒΗ","Με αυτή φορτίζεται ένα μπαλόνι πάνω στα μαλλιά","Τρίβοντας δύο υλικά μπορεί να μεταφερθούν ηλεκτρόνια."],
+["ΕΠΑΦΗ","Όταν δύο σώματα αγγίζονται","Αν ένας φορτισμένος αγωγός αγγίξει άλλον αγωγό, φορτίο μπορεί να μεταφερθεί."],
+["ΕΠΑΓΩΓΗ","Ανακατανομή φορτίου σε αγωγό χωρίς άγγιγμα","Ένα κοντινό φορτισμένο σώμα μπορεί να μετακινήσει φορτία μέσα στον αγωγό."],
+["ΜΠΑΛΟΝΙ","Το φουσκώνεις και, αφού το τρίψεις, μπορεί να κολλήσει στον τοίχο","Το τρίψιμο μπορεί να του δώσει ηλεκτρικό φορτίο."],
+["ΧΤΕΝΑ","Αν την τρίψεις στα μαλλιά, μπορεί να τραβήξει χαρτάκια","Μια πλαστική χτένα μπορεί να αποκτήσει φορτίο από την τριβή."],
+["ΧΑΡΤΑΚΙ","Μικρό κομμάτι που τραβά μια ηλεκτρισμένη χτένα","Η έλξη μπορεί να συμβεί και όταν το χαρτάκι είναι συνολικά ουδέτερο."],
+["ΣΠΙΘΑ","Μικρή λάμψη που ίσως δεις όταν αγγίζεις ένα πόμολο","Είναι γρήγορη μεταφορά φορτίου μέσα από τον αέρα."],
+["ΚΕΡΑΥΝΟΣ","Ηλεκτρική εκκένωση που μπορεί να φτάσει στο έδαφος","Συμβαίνει όταν το ηλεκτρικό πεδίο επιτρέψει μεταφορά φορτίου μέσω του αέρα."],
+["ΑΣΤΡΑΠΗ","Η λάμψη που βλέπουμε σε μια καταιγίδα","Είναι φως από μια ηλεκτρική εκκένωση στην ατμόσφαιρα."],
+["ΕΚΚΕΝΩΣΗ","Η γρήγορη μεταφορά φορτίου όταν πετάγεται σπίθα","Έτσι μπορεί να μειωθεί η διαφορά φορτίου ή δυναμικού που προκάλεσε το φαινόμενο."],
+["ΣΤΑΤΙΚΟΣ ΗΛΕΚΤΡΙΣΜΟΣ","Το φορτίο που μαζεύεται όταν τρίβουμε ένα μπαλόνι","Μπορεί να εξηγήσει γιατί το μπαλόνι τραβά μικρά αντικείμενα."],
+["ΑΓΩΓΟΣ","Υλικό όπου τα φορτία κινούνται σχετικά εύκολα","Τα μέταλλα είναι συνηθισμένα παραδείγματα."],
+["ΜΟΝΩΤΗΣ","Υλικό όπου τα φορτία δυσκολεύονται να κινηθούν","Το στεγνό πλαστικό είναι συνηθισμένο παράδειγμα."],
+["ΠΛΑΣΤΙΚΟ","Από αυτό φτιάχνεται συχνά μια χτένα","Συνήθως είναι μονωτικό υλικό."],
+["ΜΕΤΑΛΛΟ","Υλικό όπως ο χαλκός ή ο σίδηρος","Τα περισσότερα μέταλλα είναι καλοί αγωγοί."],
+["ΓΥΑΛΙ","Διάφανο υλικό ενός συνηθισμένου παραθύρου","Σε συνήθεις συνθήκες είναι ηλεκτρικός μονωτής."],
+["ΟΜΟΣΗΜΑ","Δύο θετικά ή δύο αρνητικά φορτία","Φορτία με το ίδιο πρόσημο απωθούνται."],
+["ΕΤΕΡΟΣΗΜΑ","Ένα θετικό και ένα αρνητικό φορτίο","Φορτία με διαφορετικό πρόσημο έλκονται."],
+["ΝΟΜΟΣ ΚΟΥΛΟΜΠ","Μας λέει από τι εξαρτάται η δύναμη ανάμεσα σε δύο σημειακά φορτία","Εξαρτάται από τα φορτία και μειώνεται με το τετράγωνο της απόστασης."],
+["ΔΥΝΑΜΙΚΟ","Η ηλεκτρική δυναμική ενέργεια ανά μονάδα φορτίου σε ένα σημείο","Μετριέται σε βολτ."],
+["ΗΛΕΚΤΡΟΣΚΟΠΙΟ","Όργανο που δείχνει αν υπάρχει ηλεκτρικό φορτίο","Στη συνηθισμένη εκδοχή του τα λεπτά φύλλα ανοίγουν όταν φορτιστούν ομόσημα."],
+["ΓΕΙΩΣΗ","Η σύνδεση ενός σώματος με τη Γη ώστε να περάσει φορτίο","Τα φορτία μπορούν να μετακινηθούν προς τη Γη ή από αυτήν."],
+["ΦΟΡΤΙΣΜΕΝΟ","Έτσι λέμε ένα σώμα με συνολικό φορτίο διαφορετικό από μηδέν","Έχει περίσσεια θετικού ή αρνητικού φορτίου."],
+["ΠΡΟΣΗΜΟ","Το συν ή το πλην μπροστά στο φορτίο","Μας λέει αν το φορτίο είναι θετικό ή αρνητικό."],
+["ΑΛΛΗΛΕΠΙΔΡΑΣΗ","Αυτό που συμβαίνει όταν δύο φορτία ασκούν δύναμη το ένα στο άλλο","Οι δύο δυνάμεις έχουν ίσα μέτρα και αντίθετες φορές."]
+],
+current:[
+["ΡΕΥΜΑ","Η κατευθυνόμενη κίνηση ηλεκτρικών φορτίων","Σε ένα μεταλλικό καλώδιο οι φορείς του είναι ηλεκτρόνια."],
+["ΜΠΑΤΑΡΙΑ","Δίνει ενέργεια σε έναν φακό χωρίς πρίζα","Μετατρέπει χημική ενέργεια σε ηλεκτρική ενέργεια για το κύκλωμα."],
+["ΚΥΚΛΩΜΑ","Το μονοπάτι που φτιάχνουν η μπαταρία, τα καλώδια και η λάμπα","Για να περάσει σταθερό ρεύμα χρειάζεται κλειστή διαδρομή."],
+["ΚΑΛΩΔΙΟ","Συνδέει την μπαταρία με τη λάμπα","Συνήθως έχει μεταλλικό αγωγό και μονωτικό περίβλημα."],
+["ΔΙΑΚΟΠΤΗΣ","Με αυτόν ανάβουμε ή σβήνουμε το φως","Ανοίγει ή κλείνει τη διαδρομή του ρεύματος."],
+["ΛΑΜΠΑ","Ανάβει όταν περνά ρεύμα από το κύκλωμά της","Μετατρέπει μέρος της ηλεκτρικής ενέργειας σε φως."],
+["ΤΑΣΗ","Τη μετράμε σε βολτ μεταξύ δύο σημείων","Είναι η διαφορά ηλεκτρικού δυναμικού."],
+["ΕΝΤΑΣΗ","Λέει πόσο φορτίο περνά από ένα σημείο του κυκλώματος ανά δευτερόλεπτο","Μετριέται σε αμπέρ."],
+["ΑΝΤΙΣΤΑΣΗ","Δείχνει πόσο αντιστέκεται ένα εξάρτημα στο ρεύμα","Μετριέται σε ωμ."],
+["ΑΜΠΕΡ","Η μονάδα της έντασης του ρεύματος","Το σύμβολό της είναι A."],
+["ΒΟΛΤ","Η μονάδα της ηλεκτρικής τάσης","Το σύμβολό της είναι V."],
+["ΩΜ","Η μονάδα της ηλεκτρικής αντίστασης","Το σύμβολό της είναι Ω."],
+["ΑΜΠΕΡΟΜΕΤΡΟ","Το όργανο που μετρά ένταση ρεύματος","Συνδέεται σε σειρά στον κλάδο που θέλουμε να μετρήσουμε."],
+["ΒΟΛΤΟΜΕΤΡΟ","Το όργανο που μετρά τάση","Συνδέεται παράλληλα στα δύο σημεία της μέτρησης."],
+["ΠΟΛΥΜΕΤΡΟ","Ένα όργανο για πολλές ηλεκτρικές μετρήσεις","Μπορεί να μετρήσει τάση, ένταση και αντίσταση, ανάλογα με τη ρύθμιση."],
+["ΠΟΛΟΣ","Το ένα από τα δύο άκρα της μπαταρίας","Η μπαταρία έχει θετικό και αρνητικό πόλο."],
+["ΠΗΓΗ","Η μπαταρία είναι ένα παράδειγμα στο κύκλωμα","Παρέχει ενέργεια και διατηρεί διαφορά δυναμικού στους ακροδέκτες της."],
+["ΑΝΤΙΣΤΑΤΗΣ","Εξάρτημα που περιορίζει την ένταση σε ένα κύκλωμα","Μετατρέπει ηλεκτρική ενέργεια σε θερμική."],
+["ΝΟΜΟΣ ΩΜ","Για έναν ωμικό αντιστάτη συνδέει τάση, ένταση και αντίσταση","Σε σταθερή θερμοκρασία, η τάση είναι ανάλογη της έντασης."],
+["ΣΕΙΡΑ","Σύνδεση όπου τα εξαρτήματα βρίσκονται το ένα μετά το άλλο στον ίδιο κλάδο","Από όλα περνά το ίδιο ρεύμα."],
+["ΠΑΡΑΛΛΗΛΑ","Σύνδεση όπου τα εξαρτήματα έχουν κοινά και τα δύο άκρα τους","Στα άκρα τους υπάρχει η ίδια τάση."],
+["ΚΛΑΔΟΣ","Μία διαδρομή μέσα σε κύκλωμα με διακλαδώσεις","Το ρεύμα μπορεί να μοιραστεί σε διαφορετικούς κλάδους."],
+["ΚΟΜΒΟΣ","Σημείο όπου συναντιούνται κλάδοι ενός κυκλώματος","Σε σταθερή λειτουργία, όσο ρεύμα μπαίνει συνολικά τόσο βγαίνει."],
+["ΚΛΕΙΣΤΟ ΚΥΚΛΩΜΑ","Έχει ολοκληρωμένη διαδρομή για το ρεύμα","Μια μπαταρία και μια λάμπα μπορούν τότε να λειτουργήσουν μαζί."],
+["ΑΝΟΙΧΤΟ ΚΥΚΛΩΜΑ","Έχει διακοπή στη διαδρομή","Σε ένα απλό κύκλωμα μπαταρίας και λάμπας, η λάμπα σβήνει."],
+["ΣΥΝΕΧΕΣ ΡΕΥΜΑ","Αυτό που διατηρεί την ίδια φορά","Μια μπαταρία μπορεί να το δώσει σε ένα απλό κύκλωμα."],
+["ΦΟΡΑ ΡΕΥΜΑΤΟΣ","Στο εξωτερικό κύκλωμα τη σημειώνουμε από το συν προς το πλην","Αυτή ονομάζεται συμβατική φορά."],
+["ΙΣΧΥΣ","Μας λέει πόση ενέργεια μετατρέπεται ανά δευτερόλεπτο","Στη Φυσική μετριέται σε βατ."],
+["ΒΑΤ","Η μονάδα ισχύος που γράφει συχνά μια λάμπα","Ένα βατ αντιστοιχεί σε ένα τζάουλ ανά δευτερόλεπτο."],
+["ΤΖΑΟΥΛ","Η βασική μονάδα ενέργειας","Το σύμβολό του είναι J."],
+["ΚΙΛΟΒΑΤΩΡΑ","Μονάδα ενέργειας στον λογαριασμό του ρεύματος","Μία τέτοια μονάδα αντιστοιχεί σε ισχύ ενός κιλοβάτ για μία ώρα."],
+["ΚΑΤΑΝΑΛΩΣΗ","Η ενέργεια που χρησιμοποιεί μια συσκευή κατά τη λειτουργία της","Εξαρτάται από την ισχύ και τη διάρκεια λειτουργίας."],
+["ΦΑΚΟΣ","Μικρή συσκευή που φωτίζει όταν πατήσεις το κουμπί της","Έχει πηγή, διακόπτη και φωτεινό εξάρτημα."],
+["ΧΑΛΚΟΣ","Κοκκινωπό μέταλλο που βρίσκουμε συχνά μέσα στα καλώδια","Είναι καλός αγωγός του ηλεκτρικού ρεύματος."],
+["ΣΥΡΜΑ","Λεπτό μεταλλικό νήμα που μπορεί να είναι αγωγός","Το υλικό και οι διαστάσεις του επηρεάζουν την αντίστασή του."],
+["ΜΟΝΩΣΗ","Το πλαστικό κάλυμμα γύρω από το μέταλλο του καλωδίου","Περιορίζει την ανεπιθύμητη επαφή με τον αγωγό."],
+["ΑΣΦΑΛΕΙΑ","Διακόπτει το κύκλωμα όταν περάσει υπερβολικό ρεύμα","Η τηκτή ασφάλεια ανοίγει το κύκλωμα όταν λιώσει το στοιχείο της."],
+["ΒΡΑΧΥΚΥΚΛΩΜΑ","Ανεπιθύμητη διαδρομή πολύ μικρής αντίστασης","Μπορεί να προκαλέσει πολύ μεγάλη ένταση ρεύματος."],
+["ΘΕΡΜΑΝΣΗ","Αυτό που προκαλεί το ρεύμα σε μια τοστιέρα","Μέρος της ηλεκτρικής ενέργειας μετατρέπεται σε θερμική."],
+["ΑΚΡΟΔΕΚΤΗΣ","Σημείο όπου πιάνει ή συνδέεται το καλώδιο","Χρησιμεύει για την ηλεκτρική σύνδεση εξαρτημάτων."],
+["ΕΠΑΝΑΦΟΡΤΙΣΗ","Αυτό που κάνουμε όταν αδειάσει η μπαταρία του κινητού","Η ηλεκτρική ενέργεια αποθηκεύεται κυρίως ως χημική."],
+["ΤΡΟΦΟΔΟΤΙΚΟ","Δίνει σε μια συσκευή την ηλεκτρική τάση που χρειάζεται","Πολλά τροφοδοτικά δίνουν σταθερή συνεχή τάση στην έξοδο."],
+["ΠΡΙΖΑ","Εκεί μπαίνει το φις μιας οικιακής συσκευής","Στο σπίτι δίνει εναλλασσόμενη τάση, σε αντίθεση με μια μπαταρία."],
+["ΠΟΛΙΚΟΤΗΤΑ","Το ποιο άκρο είναι συν και ποιο πλην","Ορισμένα εξαρτήματα πρέπει να συνδεθούν με συγκεκριμένο προσανατολισμό."],
+["ΦΩΤΟΒΟΛΤΑΙΚΟ","Πάνελ που αξιοποιεί το φως του ήλιου για παραγωγή ρεύματος","Μετατρέπει ενέργεια του φωτός σε ηλεκτρική."]
+]
+};
+const alphabet=[..."ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩ"];
+const $=id=>document.getElementById(id);
+let deck=[],idx=0,score=0,wins=0,guessed=new Set(),errors=0,hintUsed=false,done=false,best=0;
+try{best=Math.max(0,Number(localStorage.getItem("kremala-fysiki-v-best"))||0)}catch{}
+const normalize=s=>s.toLocaleUpperCase("el").normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function current(){return deck[idx]}
+function stats(){$("score").textContent=score;$("wins").textContent=wins+"/"+deck.length;$("best").textContent=best;$("round").textContent="Λέξη "+(idx+1)+" από "+deck.length;$("progress").style.width=((idx+(done?1:0))/deck.length*100)+"%"}
+function start(){const cat=$("category").value;deck=shuffle(Object.entries(entries).flatMap(([k,arr])=>(cat==="all"||k===cat)?arr.map(e=>({cat:k,word:e[0],hint:e[1],info:e[2]})):[])).slice(0,10);idx=0;score=0;wins=0;newWord()}
+function newWord(){guessed=new Set;errors=0;hintUsed=false;done=false;$("topic").textContent=categories[current().cat];$("hint").disabled=false;$("help").hidden=true;$("result").hidden=true;$("result").className="result";$("feedback").textContent="Διάλεξε ένα γράμμα. Έχεις 6 ευκαιρίες για λάθος.";$("feedback").className="feedback";render()}
+function render(){
+ const w=$("word");w.replaceChildren();
+ for(const group of current().word.split(" ")){const block=document.createElement("div");block.className="wordblock";for(const ch of group){const t=document.createElement("span");t.className="tile";const found=guessed.has(ch);t.textContent=found||done?ch:"";if(found)t.classList.add("revealed");else if(done)t.classList.add("missed");block.append(t)}w.append(block)}
+ w.setAttribute("aria-label",current().word.split("").map(c=>c===" "?", ":guessed.has(c)||done?c:"κενό").join(" "));
+ $("lives").replaceChildren();for(let i=0;i<6;i++){const dot=document.createElement("span");dot.className="dot"+(i<errors?" used":"");dot.setAttribute("aria-hidden","true");$("lives").append(dot)}const l=document.createElement("b");l.textContent=(6-errors)+" / 6 ευκαιρίες";$("lives").append(l);
+ document.querySelectorAll(".part").forEach((el,i)=>el.classList.toggle("show",i<errors));
+ for(const b of $("keyboard").children){const ch=b.dataset.letter;const used=guessed.has(ch);b.disabled=done||used;b.className="key"+(used?(current().word.includes(ch)?" good":" bad"):"");b.setAttribute("aria-label",ch+(used?(current().word.includes(ch)?", σωστό":", λάθος"):""))}
+ stats();
+}
+function choose(ch){if(done||!alphabet.includes(ch)||guessed.has(ch))return;guessed.add(ch);const correct=current().word.includes(ch);if(!correct)errors++;$("feedback").className="feedback "+(correct?"good":"bad");$("feedback").textContent=correct?"Σωστά! Υπάρχει το "+ch+".":"Δεν υπάρχει το "+ch+".";const solved=[...current().word].every(c=>c===" "||guessed.has(c));if(solved||errors>=6)finish(solved);else render()}
+function finish(won){done=true;let points=0;if(won){wins++;points=Math.max(0,100-10*errors-(hintUsed?20:0));score+=points}if(score>best){best=score;try{localStorage.setItem("kremala-fysiki-v-best",String(best))}catch{}}
+ $("hint").disabled=true;$("result").hidden=false;$("result").className="result"+(won?"":" loss");$("resultTitle").textContent=won?"Μπράβο! +"+points+" πόντοι":"Η λέξη ήταν: "+current().word;$("explanation").textContent=current().info;$("next").textContent=idx===deck.length-1?"Δες το αποτέλεσμα →":"Επόμενη λέξη →";$("feedback").textContent=won?"Βρήκες τη λέξη!":"Δεν πειράζει. Μαθαίνουμε και από τα λάθη!";$("feedback").className="feedback "+(won?"good":"bad");render()}
+$("hint").onclick=()=>{if(done||hintUsed)return;hintUsed=true;$("help").hidden=false;$("help").textContent=current().hint;$("hint").disabled=true};
+$("next").onclick=()=>{if(!done)return;if(idx+1<deck.length){idx++;newWord()}else{$("resultTitle").textContent="Τέλος παιχνιδιού!";$("explanation").textContent="Βρήκες "+wins+" από "+deck.length+" λέξεις. Συνολική βαθμολογία: "+score+" πόντοι."; $("next").textContent="Παίξε ξανά ↻";$("next").onclick=()=>{start();$("next").onclick=nextWord}}};
+const nextWord=$("next").onclick;
+$("restart").onclick=()=>{start();$("next").onclick=nextWord};
+$("category").onchange=()=>{start();$("next").onclick=nextWord};
+for(const ch of alphabet){const b=document.createElement("button");b.type="button";b.className="key";b.dataset.letter=ch;b.textContent=ch;b.onclick=()=>choose(ch);$("keyboard").append(b)}
+document.addEventListener("keydown",e=>{if(e.ctrlKey||e.altKey||e.metaKey||e.target.tagName==="SELECT")return;const ch=normalize(e.key);if(alphabet.includes(ch)){e.preventDefault();choose(ch)}});
+start();
+</script>
+</body></html>

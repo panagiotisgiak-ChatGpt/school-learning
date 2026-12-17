@@ -251,6 +251,12 @@
                       "url": "deuteros-nomos-varytita-askiseis.pdf",
                       "date": "2026-12-16",
                       "type": "pdf"
+                    },
+                    {
+                      "title": "🎧 Άκου το μάθημα – Β΄ Νόμος του Νεύτωνα – Βάρος",
+                      "url": "deuteros-nomos-varytita-audio.mp3",
+                      "date": "2026-12-17",
+                      "type": "audio"
                     }
                   ]
                 },
@@ -283,6 +289,12 @@
                       "url": "trivi-askiseis.pdf",
                       "date": "2026-12-16",
                       "type": "pdf"
+                    },
+                    {
+                      "title": "🎧 Άκου το μάθημα – Η αόρατη δύναμη της τριβής",
+                      "url": "trivi-audio.mp3",
+                      "date": "2026-12-17",
+                      "type": "audio"
                     }
                   ]
                 }
@@ -477,6 +489,12 @@
               "url": "exetastea-yli-fysiki-a.pdf",
               "date": "2026-12-14",
               "type": "pdf"
+            },
+            {
+              "title": "🎮 Κρεμάλα Φυσικής Α΄ Λυκείου",
+              "url": "kremala-fysiki-a.html",
+              "date": "2026-12-17",
+              "type": "app"
             }
           ]
         },
@@ -728,7 +746,57 @@
               "id": "1-2-4",
               "title": "12. Αναπαραγωγή – Ανάπτυξη",
               "materials": [],
-              "units": [],
+              "units": [
+                {
+                  "id": "1-2-4-a",
+                  "title": "Δομή και λειτουργία του αναπαραγωγικού συστήματος",
+                  "sectionLabel": "1.",
+                  "topics": [
+                    "Ανδρικό και γυναικείο αναπαραγωγικό σύστημα",
+                    "Γεννητικά κύτταρα και ορμόνες"
+                  ],
+                  "materials": [
+                    {
+                      "title": "Παρουσίαση – Το θαύμα της αναπαραγωγής (18 διαφάνειες)",
+                      "url": "anaparagogiko-systima.pdf",
+                      "date": "2026-12-17",
+                      "type": "pdf"
+                    },
+                    {
+                      "title": "Τεστ γνώσεων – Δομή και λειτουργία του αναπαραγωγικού συστήματος",
+                      "url": "anaparagogiko-systima-test.html",
+                      "date": "2026-12-17",
+                      "type": "quiz"
+                    }
+                  ],
+                  "extras": []
+                },
+                {
+                  "id": "1-2-4-b",
+                  "title": "Ανάπτυξη του εμβρύου – Τοκετός",
+                  "sectionLabel": "2.",
+                  "topics": [
+                    "Γονιμοποίηση και εμφύτευση",
+                    "Ανάπτυξη του εμβρύου",
+                    "Εγκυμοσύνη και τοκετός"
+                  ],
+                  "materials": [
+                    {
+                      "title": "Παρουσίαση – Το ταξίδι της ζωής (20 διαφάνειες)",
+                      "url": "anaptyxi-emvryou.pdf",
+                      "date": "2026-12-17",
+                      "type": "pdf"
+                    },
+                    {
+                      "title": "Τεστ γνώσεων – Ανάπτυξη του εμβρύου – Τοκετός",
+                      "url": "anaptyxi-emvryou-test.html",
+                      "date": "2026-12-17",
+                      "type": "quiz"
+                    }
+                  ],
+                  "extras": []
+                }
+              ],
               "curriculum": [
                 {
                   "id": "1-2-4-1",
@@ -747,6 +815,12 @@
               "url": "exetastea-yli-viologia-a.pdf",
               "date": "2026-12-14",
               "type": "pdf"
+            },
+            {
+              "title": "🎮 Κρεμάλα Βιολογίας – 88 λέξεις",
+              "url": "kremala-viologia-88.html",
+              "date": "2026-12-17",
+              "type": "app"
             }
           ]
         }
@@ -1059,6 +1133,12 @@
               "url": "exetastea-yli-fysiki-v.pdf",
               "date": "2026-12-14",
               "type": "pdf"
+            },
+            {
+              "title": "🎮 Κρεμάλα Φυσικής Β΄ Λυκείου",
+              "url": "kremala-fysiki-v.html",
+              "date": "2026-12-17",
+              "type": "app"
             }
           ]
         }
@@ -1342,7 +1422,20 @@
             {
               "id": "3-1-6",
               "title": "6. Ηχητικά κύματα",
-              "materials": [],
+              "materials": [
+                {
+                  "title": "Παρουσίαση – Ο μυστικός κόσμος των ήχων (14 διαφάνειες)",
+                  "url": "ichitika-kymata.pdf",
+                  "date": "2026-12-17",
+                  "type": "pdf"
+                },
+                {
+                  "title": "Τεστ γνώσεων – Ηχητικά κύματα",
+                  "url": "ichitika-kymata-test.html",
+                  "date": "2026-12-17",
+                  "type": "quiz"
+                }
+              ],
               "units": [],
               "curriculum": [
                 {
@@ -1498,6 +1591,12 @@
               "url": "exetastea-yli-fysiki-g.pdf",
               "date": "2026-12-14",
               "type": "pdf"
+            },
+            {
+              "title": "🏆 Το Εκατομμύριο της Φυσικής – Κεφάλαια 1–5",
+              "url": "ekatommyrio1_5kef-g.html",
+              "date": "2026-12-17",
+              "type": "app"
             }
           ]
         }
@@ -1505,5 +1604,5 @@
       "extras": []
     }
   ],
-  "revision": "2026-12-16-v1.13"
+  "revision": "2026-12-17-v1.14"
 }
