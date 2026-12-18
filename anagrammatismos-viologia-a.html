@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="el"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Αναγραμματισμός · Βιολογία Α΄ Λυκείου</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#111b2c;color:#f5f8ff;font:1rem/1.5 system-ui,sans-serif}main{max-width:680px;margin:auto;padding:clamp(14px,5vw,36px)}header{border-left:5px solid #53edcf;padding-left:14px}header p{color:#8bf6df;margin:0}h1{font-size:clamp(25px,6vw,42px);line-height:1.12;margin:.25em 0 .6em}h2{font-size:1.25rem;margin:.5em 0}section{background:#1b2b42;border:1px solid #547297;border-radius:20px;padding:clamp(12px,4vw,25px)}#round{color:#ffdc91}#clue{font-size:1.12rem;margin:.4em 0 1em}.row,.controls{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}.row{min-height:44px}.row button{width:clamp(36px,10vw,49px);padding:0;font-size:1.25rem}.slots{padding:9px;background:#101b2c;border-radius:12px}.slots span{display:grid;place-items:center;width:clamp(36px,10vw,49px);min-height:44px;border-bottom:2px solid #7891b0;color:#ffdc91;font-weight:bold;font-size:1.25rem}button{font:inherit;font-weight:700;min-height:44px;border-radius:10px;padding:6px 12px;border:1px solid #7790b4;background:#314e71;color:white;cursor:pointer}button:disabled{opacity:.42;cursor:default}button:focus-visible{outline:3px solid #ffd36b;outline-offset:2px}.primary{background:#ffd36b;color:#292000;border-color:#ffd36b}#message{min-height:1.5em;color:#a6f6e2;margin-bottom:0}
+</style></head>
+<body><main><header><p>Μαθαίνω &amp; Εξασκούμαι · Βιολογία Α΄ Λυκείου</p><h1>Αναγραμματισμός επιστημονικών όρων</h1></header>
+<p>Διάβασε το στοιχείο και πάτησε τα γράμματα με τη σωστή σειρά.</p>
+<section><strong id="round"></strong><h2 id="heading" tabindex="-1">Ποια λέξη ψάχνουμε;</h2>
+<p id="clue"></p><div id="slots" class="row slots" aria-label="Η λέξη σου"></div><div id="letters" class="row" aria-label="Διαθέσιμα γράμματα"></div>
+<div class="controls"><button id="undo">Σβήσε γράμμα</button><button id="hint">Πρώτο γράμμα</button><button id="check" class="primary">Έλεγχος</button><button id="next" class="primary" hidden>Επόμενη λέξη →</button></div><p id="message" aria-live="polite"></p></section>
+</main><script>
+"use strict";
+const bank=[
+["ΚΥΤΤΑΡΟ","Η μικρότερη μονάδα της ζωής."],
+["ΠΥΡΗΝΑΣ","Εδώ βρίσκεται το μεγαλύτερο μέρος του DNA του ανθρώπινου κυττάρου."],
+["ΜΕΜΒΡΑΝΗ","Περιβάλλει το κύτταρο."],
+["ΙΣΤΟΣ","Ομάδα κυττάρων με κοινή λειτουργία."],
+["ΟΡΓΑΝΟ","Αποτελείται από διαφορετικούς ιστούς."],
+["ΝΕΥΡΙΚΟΣ","Είναι ο ιστός που μεταφέρει πληροφορίες."],
+["ΜΥΙΚΟΣ","Χάρη σε αυτόν τον ιστό κινούμαστε."],
+["ΕΠΙΘΗΛΙΟ","Καλύπτει επιφάνειες και κοιλότητες του σώματος."],
+["ΚΥΤΤΑΡΟΠΛΑΣΜΑ","Βρίσκεται στο εσωτερικό του κυττάρου, έξω από τον πυρήνα."],
+["ΣΥΝΔΕΤΙΚΟΣ","Στηρίζει και συνδέει άλλους ιστούς."],
+["ΜΙΤΟΧΟΝΔΡΙΟ","Μικρή δομή που βοηθά το κύτταρο να αξιοποιήσει την ενέργεια της τροφής"],
+["ΣΚΕΛΕΤΟΣ","Όλα τα οστά μας μαζί"],
+["ΜΥΣ","Μας βοηθά να κινήσουμε το χέρι"],
+["ΔΕΡΜΑ","Καλύπτει το σώμα μας"],
+["ΟΣΤΟ","Σκληρό μέρος του σκελετού"],
+["ΧΟΝΔΡΟΣ","Εύκαμπτος ιστός στο εξωτερικό αυτί"],
+["ΛΙΠΟΣ","Το σώμα το αποθηκεύει ως απόθεμα ενέργειας"],
+["ΠΡΩΤΕΙΝΗ","Θρεπτικό συστατικό που βρίσκεις στα αυγά και στις φακές"],
+["ΚΑΡΔΙΑ","Η αντλία του κυκλοφορικού συστήματος."],
+["ΑΡΤΗΡΙΑ","Μεταφέρει αίμα μακριά από την καρδιά."],
+["ΦΛΕΒΑ","Μεταφέρει αίμα προς την καρδιά."],
+["ΤΡΙΧΟΕΙΔΗ","Πολύ λεπτά αγγεία, όπου ανταλλάσσονται ουσίες."],
+["ΠΛΑΣΜΑ","Το υγρό μέρος του αίματος."],
+["ΑΙΜΟΣΦΑΙΡΙΝΗ","Πρωτεΐνη που μεταφέρει οξυγόνο."],
+["ΑΙΜΟΠΕΤΑΛΙΑ","Βοηθούν να σταματήσει η αιμορραγία."],
+["ΛΕΥΚΟΚΥΤΤΑΡΑ","Συμμετέχουν στην άμυνα του οργανισμού."],
+["ΒΑΛΒΙΔΑ","Εμποδίζει την αντίστροφη ροή του αίματος."],
+["ΠΙΕΣΗ","Η δύναμη ανά μονάδα επιφάνειας που ασκεί το αίμα στα τοιχώματα."],
+["ΣΦΥΓΜΟΣ","Τον αισθάνεσαι στον καρπό όταν βάλεις τα δάχτυλα"],
+["ΟΞΥΓΟΝΟ","Αέριο από τον αέρα που μεταφέρει το αίμα στους ιστούς"],
+["ΠΝΕΥΜΟΝΕΣ","Τα δύο όργανα που γεμίζουν αέρα όταν εισπνέουμε"],
+["ΚΟΛΠΟΣ","Ένας από τους πάνω χώρους της καρδιάς"],
+["ΚΟΙΛΙΑ","Ένας από τους κάτω χώρους της καρδιάς"],
+["ΑΟΡΤΗ","Η μεγαλύτερη αρτηρία του σώματος"],
+["ΑΓΓΕΙΟ","Σωληνάκι μέσα στο οποίο κυκλοφορεί αίμα"],
+["ΠΗΞΗ","Διαδικασία που βοηθά να σταματήσει το αίμα από ένα κόψιμο"],
+["ΝΕΥΡΩΝΑΣ","Ειδικευμένο κύτταρο του νευρικού συστήματος."],
+["ΔΕΝΔΡΙΤΕΣ","Διακλαδώσεις που συνήθως δέχονται σήματα."],
+["ΝΕΥΡΑΞΟΝΑΣ","Μακριά προέκταση ενός νευρώνα."],
+["ΣΥΝΑΨΗ","Σημείο επικοινωνίας ανάμεσα σε κύτταρα."],
+["ΕΓΚΕΦΑΛΟΣ","Το βασικό κέντρο επεξεργασίας πληροφοριών."],
+["ΠΑΡΕΓΚΕΦΑΛΙΔΑ","Βοηθά στην ισορροπία και στον συντονισμό."],
+["ΑΝΤΑΝΑΚΛΑΣΤΙΚΟ","Γρήγορη, αυτόματη αντίδραση σε ερέθισμα."],
+["ΝΕΥΡΟ","Δέσμη νευρικών ινών."],
+["ΕΡΕΘΙΣΜΑ","Μια αλλαγή που μπορεί να γίνει αντιληπτή από έναν υποδοχέα."],
+["ΟΡΑΣΗ","Η αίσθηση με την οποία διαβάζεις μια πινακίδα"],
+["ΑΚΟΗ","Χάρη σε αυτή ακούς μουσική"],
+["ΑΦΗ","Η αίσθηση που σε βοηθά να ξεχωρίσεις το λείο από το τραχύ"],
+["ΓΕΥΣΗ","Σε βοηθά να καταλάβεις αν κάτι είναι γλυκό ή αλμυρό"],
+["ΟΣΦΡΗΣΗ","Η αίσθηση με την οποία καταλαβαίνεις μια μυρωδιά"],
+["ΜΝΗΜΗ","Χάρη σε αυτή θυμάσαι το όνομα ενός φίλου"],
+["ΠΟΝΟΣ","Το νιώθεις αν χτυπήσεις το δάχτυλό σου"],
+["ΥΠΝΟΣ","Συνήθως γίνεται τη νύχτα και μας ξεκουράζει"],
+["ΩΑΡΙΟ","Το γυναικείο γεννητικό κύτταρο."],
+["ΣΠΕΡΜΑΤΟΖΩΑΡΙΟ","Το ανδρικό γεννητικό κύτταρο."],
+["ΓΟΝΙΜΟΠΟΙΗΣΗ","Η ένωση των δύο γεννητικών κυττάρων."],
+["ΖΥΓΩΤΟ","Το πρώτο κύτταρο μετά τη γονιμοποίηση."],
+["ΩΟΘΗΚΗ","Όργανο που παράγει ωάρια και ορμόνες."],
+["ΜΗΤΡΑ","Το όργανο όπου αναπτύσσεται το έμβρυο."],
+["ΠΛΑΚΟΥΝΤΑΣ","Επιτρέπει την ανταλλαγή ουσιών μεταξύ μητέρας και εμβρύου."],
+["ΕΜΒΡΥΟ","Ο νέος οργανισμός στα πρώτα στάδια της ανάπτυξης."],
+["ΩΟΡΡΗΞΙΑ","Η απελευθέρωση ωαρίου από την ωοθήκη."],
+["ΟΡΧΕΙΣ","Όργανα που παράγουν σπερματοζωάρια."],
+["ΕΓΚΥΜΟΣΥΝΗ","Το διάστημα που αναπτύσσεται το έμβρυο μέσα στη μήτρα"],
+["ΓΕΝΝΗΣΗ","Όταν το μωρό βγαίνει από το σώμα της μητέρας"],
+["ΤΟΚΕΤΟΣ","Η διαδικασία με την οποία γεννιέται το μωρό"],
+["ΣΑΛΠΙΓΓΑ","Σωλήνας όπου συνήθως συναντιούνται ωάριο και σπερματοζωάριο"],
+["ΤΡΑΧΗΛΟΣ","Το χαμηλότερο και στενότερο τμήμα της μήτρας"],
+["ΗΒΗ","Το στάδιο της εφηβείας με αλλαγές στο σώμα λόγω ορμονών"],
+["ΟΡΜΟΝΗ","Χημικό μήνυμα που μπορεί να ταξιδεύει με το αίμα"]
+];
+let words=[];
+const el=id=>document.getElementById(id);
+let index=0, letters=[], picked=[], solved=false;
+const word=()=>words[index][0];
+function start(){
+  picked=[]; solved=false;
+  letters=[...word()];
+  for(let i=letters.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    [letters[i],letters[j]]=[letters[j],letters[i]];
+  }
+  if(letters.join("")===word()) letters.push(letters.shift());
+  el("round").textContent="Λέξη "+(index+1)+" από "+words.length;
+  el("clue").textContent=words[index][1];
+  el("message").textContent="";
+  el("next").hidden=true;
+  render();
+}
+function render(){
+  const slots=[...word()].map((_,i)=>{
+    const span=document.createElement("span");
+    span.textContent=letters[picked[i]]||"";
+    return span;
+  });
+  el("slots").replaceChildren(...slots);
+  const buttons=letters.map((letter,i)=>{
+    const button=document.createElement("button");
+    button.textContent=letter;
+    button.disabled=solved||picked.includes(i);
+    button.onclick=()=>{
+      picked.push(i);
+      el("message").textContent="";
+      render();
+      const available=el("letters").querySelector("button:not(:disabled)");
+      (available||el("check")).focus();
+    };
+    return button;
+  });
+  el("letters").replaceChildren(...buttons);
+  el("undo").disabled=solved||picked.length===0;
+  el("hint").disabled=solved;
+  el("check").disabled=solved||picked.length<word().length;
+}
+el("undo").onclick=()=>{picked.pop();el("message").textContent="";render();if(!picked.length)el("letters").querySelector("button").focus();};
+el("hint").onclick=()=>{el("message").textContent="Η λέξη αρχίζει από "+word()[0]+".";};
+el("check").onclick=()=>{
+  if(picked.map(i=>letters[i]).join("")!==word()){
+    el("message").textContent="Η σειρά θέλει διόρθωση. Πάτησε «Σβήσε γράμμα» και ξαναδοκίμασε.";
+    return;
+  }
+  solved=true;
+  render();
+  const last=index===words.length-1;
+  el("message").textContent=last?"Μπράβο! Βρήκες και τις επτά λέξεις.":"Σωστά! Η λέξη είναι "+word()+".";
+  el("next").textContent=last?"Παίξε ξανά ↻":"Επόμενη λέξη →";
+  el("next").hidden=false;
+  el("next").focus();
+};
+function newGame(){
+  const candidates=bank.slice();
+  for(let i=0;i<7;i++){
+    const j=i+Math.floor(Math.random()*(candidates.length-i));
+    [candidates[i],candidates[j]]=[candidates[j],candidates[i]];
+  }
+  words=candidates.slice(0,7);
+  index=0;
+  start();
+}
+el("next").onclick=()=>{
+  if(index+1===words.length) newGame();
+  else {index++;start();}
+  el("heading").focus();
+};
+newGame();
+</script></body></html>

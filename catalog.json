@@ -495,6 +495,12 @@
               "url": "kremala-fysiki-a.html",
               "date": "2026-12-17",
               "type": "app"
+            },
+            {
+              "title": "🎮 Αναγραμματισμός – Φυσική Α΄ Λυκείου",
+              "url": "anagrammatismos-fysiki-a.html",
+              "date": "2026-12-18",
+              "type": "app"
             }
           ]
         },
@@ -821,11 +827,30 @@
               "url": "kremala-viologia-88.html",
               "date": "2026-12-17",
               "type": "app"
+            },
+            {
+              "title": "🎮 Αναγραμματισμός – Βιολογία Α΄ Λυκείου",
+              "url": "anagrammatismos-viologia-a.html",
+              "date": "2026-12-18",
+              "type": "app"
             }
           ]
         }
       ],
-      "extras": []
+      "extras": [
+        {
+          "title": "📦 Πώς τα πας στις μετακομίσεις;",
+          "url": "praxi-metakomiseis.html",
+          "date": "2026-12-18",
+          "type": "app"
+        },
+        {
+          "title": "🔬 Πρώτη μέρα στο μικροβιολογικό εργαστήριο",
+          "url": "praxi-ergastirio.html",
+          "date": "2026-12-18",
+          "type": "app"
+        }
+      ]
     },
     {
       "id": "2",
@@ -1139,11 +1164,24 @@
               "url": "kremala-fysiki-v.html",
               "date": "2026-12-17",
               "type": "app"
+            },
+            {
+              "title": "🎮 Αναγραμματισμός – Φυσική Β΄ Λυκείου",
+              "url": "anagrammatismos-fysiki-v.html",
+              "date": "2026-12-18",
+              "type": "app"
             }
           ]
         }
       ],
-      "extras": []
+      "extras": [
+        {
+          "title": "💡 Πόσο καλός ηλεκτρολόγος είσαι;",
+          "url": "praxi-ilektrologos.html",
+          "date": "2026-12-18",
+          "type": "app"
+        }
+      ]
     },
     {
       "id": "3",
@@ -1483,7 +1521,20 @@
             {
               "id": "3-1-7",
               "title": "7. Ηλεκτρομαγνητικά κύματα",
-              "materials": [],
+              "materials": [
+                {
+                  "title": "Παρουσίαση – Τα Αόρατα Κύματα Γύρω Μας (18 διαφάνειες)",
+                  "url": "ilektromagnitika-kymata.pdf",
+                  "date": "2026-12-18",
+                  "type": "pdf"
+                },
+                {
+                  "title": "Τεστ γνώσεων – Ηλεκτρομαγνητικά κύματα",
+                  "url": "ilektromagnitika-kymata-test.html",
+                  "date": "2026-12-18",
+                  "type": "quiz"
+                }
+              ],
               "units": [],
               "curriculum": [
                 {
@@ -1507,7 +1558,20 @@
             {
               "id": "3-1-8",
               "title": "8. Φως – Ανάκλαση – Κάτοπτρα",
-              "materials": [],
+              "materials": [
+                {
+                  "title": "Παρουσίαση – Το ταξίδι του φωτός (15 διαφάνειες)",
+                  "url": "fos-anaklasi-katoptra.pdf",
+                  "date": "2026-12-18",
+                  "type": "pdf"
+                },
+                {
+                  "title": "Τεστ γνώσεων – Φως – Ανάκλαση – Κάτοπτρα",
+                  "url": "fos-anaklasi-katoptra-test.html",
+                  "date": "2026-12-18",
+                  "type": "quiz"
+                }
+              ],
               "units": [],
               "curriculum": [
                 {
@@ -1535,7 +1599,20 @@
             {
               "id": "3-1-9",
               "title": "9. Διάθλαση – Φακοί – Όραση",
-              "materials": [],
+              "materials": [
+                {
+                  "title": "Παρουσίαση – Διάθλαση – Φακοί – Όραση (20 διαφάνειες)",
+                  "url": "diathlasi-fakoi-orasi.pdf",
+                  "date": "2026-12-18",
+                  "type": "pdf"
+                },
+                {
+                  "title": "Τεστ γνώσεων – Διάθλαση – Φακοί – Όραση",
+                  "url": "diathlasi-fakoi-orasi-test.html",
+                  "date": "2026-12-18",
+                  "type": "quiz"
+                }
+              ],
               "units": [],
               "curriculum": [
                 {
@@ -1563,7 +1640,20 @@
             {
               "id": "3-1-10",
               "title": "11. Ακτινοβολίες και περιβάλλον",
-              "materials": [],
+              "materials": [
+                {
+                  "title": "Παρουσίαση – Η αόρατη δύναμη της ραδιενέργειας (20 διαφάνειες)",
+                  "url": "aktinovolies-perivallon.pdf",
+                  "date": "2026-12-18",
+                  "type": "pdf"
+                },
+                {
+                  "title": "Τεστ γνώσεων – Ακτινοβολίες και περιβάλλον",
+                  "url": "aktinovolies-perivallon-test.html",
+                  "date": "2026-12-18",
+                  "type": "quiz"
+                }
+              ],
               "units": [],
               "curriculum": [
                 {
@@ -1601,8 +1691,15 @@
           ]
         }
       ],
-      "extras": []
+      "extras": [
+        {
+          "title": "🎧 Απόψε είσαι ο ηχολήπτης!",
+          "url": "praxi-iholiptis.html",
+          "date": "2026-12-18",
+          "type": "app"
+        }
+      ]
     }
   ],
-  "revision": "2026-12-17-v1.14"
+  "revision": "2026-12-18-v1.15"
 }

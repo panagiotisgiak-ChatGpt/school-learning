@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="el"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Αναγραμματισμός · Φυσική Α΄ Λυκείου</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#111b2c;color:#f5f8ff;font:1rem/1.5 system-ui,sans-serif}main{max-width:680px;margin:auto;padding:clamp(14px,5vw,36px)}header{border-left:5px solid #53edcf;padding-left:14px}header p{color:#8bf6df;margin:0}h1{font-size:clamp(25px,6vw,42px);line-height:1.12;margin:.25em 0 .6em}h2{font-size:1.25rem;margin:.5em 0}section{background:#1b2b42;border:1px solid #547297;border-radius:20px;padding:clamp(12px,4vw,25px)}#round{color:#ffdc91}#clue{font-size:1.12rem;margin:.4em 0 1em}.row,.controls{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}.row{min-height:44px}.row button{width:clamp(36px,10vw,49px);padding:0;font-size:1.25rem}.slots{padding:9px;background:#101b2c;border-radius:12px}.slots span{display:grid;place-items:center;width:clamp(36px,10vw,49px);min-height:44px;border-bottom:2px solid #7891b0;color:#ffdc91;font-weight:bold;font-size:1.25rem}button{font:inherit;font-weight:700;min-height:44px;border-radius:10px;padding:6px 12px;border:1px solid #7790b4;background:#314e71;color:white;cursor:pointer}button:disabled{opacity:.42;cursor:default}button:focus-visible{outline:3px solid #ffd36b;outline-offset:2px}.primary{background:#ffd36b;color:#292000;border-color:#ffd36b}#message{min-height:1.5em;color:#a6f6e2;margin-bottom:0}
+</style></head>
+<body><main><header><p>Μαθαίνω &amp; Εξασκούμαι · Φυσική Α΄ Λυκείου</p><h1>Αναγραμματισμός επιστημονικών όρων</h1></header>
+<p>Διάβασε το στοιχείο και πάτησε τα γράμματα με τη σωστή σειρά.</p>
+<section><strong id="round"></strong><h2 id="heading" tabindex="-1">Ποια λέξη ψάχνουμε;</h2>
+<p id="clue"></p><div id="slots" class="row slots" aria-label="Η λέξη σου"></div><div id="letters" class="row" aria-label="Διαθέσιμα γράμματα"></div>
+<div class="controls"><button id="undo">Σβήσε γράμμα</button><button id="hint">Πρώτο γράμμα</button><button id="check" class="primary">Έλεγχος</button><button id="next" class="primary" hidden>Επόμενη λέξη →</button></div><p id="message" aria-live="polite"></p></section>
+</main><script>
+"use strict";
+const bank=[
+["ΔΥΝΑΜΗ","Ένα σπρώξιμο ή τράβηγμα"],
+["ΒΑΡΟΣ","Η Γη σε τραβά προς τα κάτω"],
+["ΜΑΖΑ","Τη μετράμε σε κιλά"],
+["ΝΙΟΥΤΟΝ","Η μονάδα της δύναμης"],
+["ΔΥΝΑΜΟΜΕΤΡΟ","Όργανο που μετρά δύναμη"],
+["ΕΛΑΤΗΡΙΟ","Το τεντώνεις και μπορεί να ξαναμαζευτεί"],
+["ΒΑΡΥΤΗΤΑ","Κάνει ένα μήλο να πέσει"],
+["ΙΣΟΡΡΟΠΙΑ","Το βιβλίο μένει ακίνητο στο τραπέζι"],
+["ΣΥΝΙΣΤΑΜΕΝΗ","Μία δύναμη που κάνει τη δουλειά όλων μαζί"],
+["ΚΑΤΕΥΘΥΝΣΗ","Τη δείχνει ένα βέλος"],
+["ΜΕΤΡΟ","Ο αριθμός που λέει πόσο μεγάλη είναι μια δύναμη"],
+["ΔΙΑΝΥΣΜΑ","Το σχεδιάζουμε σαν βέλος"],
+["ΣΤΗΡΙΞΗ","Αυτό που προσφέρει το τραπέζι στο βιβλίο"],
+["ΕΠΑΦΗ","Όταν δύο σώματα αγγίζονται"],
+["ΕΛΞΗ","Τράβηγμα προς το μέρος μας"],
+["ΑΠΩΘΗΣΗ","Δύο σώματα σπρώχνονται μακριά"],
+["ΝΗΜΑ","Λεπτό σκοινί που μπορεί να κρατά ένα βαρίδι"],
+["ΚΑΘΕΤΗ","Σχηματίζει ορθή γωνία με την επιφάνεια"],
+["ΟΡΙΖΟΝΤΙΑ","Όπως η επιφάνεια ήρεμου νερού"],
+["ΚΑΤΑΚΟΡΥΦΗ","Η διεύθυνση ενός νήματος με βαρίδι"],
+["ΑΝΤΙΘΕΤΕΣ","Ίδιος άξονας, διαφορετική φορά"],
+["ΑΚΙΝΗΣΙΑ","Μένω στην ίδια θέση"],
+["ΠΑΡΑΜΟΡΦΩΣΗ","Αυτό που παθαίνει ένα σφουγγάρι όταν το πιέζουμε"],
+["ΕΛΑΣΤΙΚΟΤΗΤΑ","Ένα λαστιχάκι ξαναπαίρνει το σχήμα του"],
+["ΚΙΝΗΣΗ","Αλλάζει η θέση ενός σώματος"],
+["ΘΕΣΗ","Το πού βρίσκεται ένα σώμα"],
+["ΤΡΟΧΙΑ","Η γραμμή που ακολουθεί ένα σώμα"],
+["ΤΑΧΥΤΗΤΑ","Λέει πόσο γρήγορα κινούμαστε και προς τα πού"],
+["ΧΡΟΝΟΣ","Τον μετράμε με ρολόι"],
+["ΑΠΟΣΤΑΣΗ","Πόσο μακριά είναι δύο σημεία"],
+["ΔΙΑΔΡΟΜΗ","Ο δρόμος που ακολούθησε το ποδήλατο"],
+["ΜΕΤΑΤΟΠΙΣΗ","Ένα βέλος από την αρχική στην τελική θέση"],
+["ΕΠΙΤΑΧΥΝΣΗ","Πόσο γρήγορα αλλάζει η ταχύτητα"],
+["ΕΠΙΒΡΑΔΥΝΣΗ","Αυτό που συμβαίνει όταν το ποδήλατο κόβει ταχύτητα"],
+["ΤΡΙΒΗ","Δυσκολεύει ένα κουτί που σέρνεται στο πάτωμα"],
+["ΟΛΙΣΘΗΣΗ","Ένα κουτί γλιστρά πάνω στο πάτωμα"],
+["ΑΔΡΑΝΕΙΑ","Στο φρενάρισμα το σώμα σου τείνει να πάει μπροστά"],
+["ΦΡΕΝΟ","Το πατάμε για να κόψουμε ταχύτητα"],
+["ΧΡΟΝΟΜΕΤΡΟ","Μετρά πόσο κράτησε ένας αγώνας"],
+["ΔΕΥΤΕΡΟΛΕΠΤΟ","Εξήντα από αυτά κάνουν ένα λεπτό"],
+["ΤΑΧΥΜΕΤΡΟ","Στο αυτοκίνητο δείχνει πόσο γρήγορα πάμε τώρα"],
+["ΑΝΤΙΔΡΑΣΗ","Στο ζευγάρι δυνάμεων, η άλλη λέγεται δράση"],
+["ΔΡΑΣΗ","Λέμε αυτή τη λέξη μαζί με την αντίδραση"],
+["ΠΤΩΣΗ","Ένα αντικείμενο κινείται προς το έδαφος"],
+["ΑΕΡΑΣ","Αυτό που αντιστέκεται στην πτώση ενός αλεξίπτωτου"],
+["ΕΥΘΕΙΑ","Γραμμή χωρίς στροφή"],
+["ΚΑΜΠΥΛΗ","Γραμμή που λυγίζει"],
+["ΕΡΓΟ","Το παράγει μια δύναμη όταν σπρώχνει ένα κουτί προς τη φορά της κίνησης"],
+["ΕΝΕΡΓΕΙΑ","Τη χρειάζεσαι για να τρέξεις ή να σηκώσεις μια τσάντα"],
+["ΤΖΑΟΥΛ","Η μονάδα του έργου και της ενέργειας"],
+["ΙΣΧΥΣ","Λέει πόσο γρήγορα γίνεται ένα έργο"],
+["ΒΑΤ","Η μονάδα της ισχύος"],
+["ΚΙΝΗΤΙΚΗ","Η ενέργεια που έχει ένα κινούμενο ποδήλατο"],
+["ΔΥΝΑΜΙΚΗ","Η ενέργεια που μπορεί να έχει μια μπάλα ψηλά"],
+["ΜΗΧΑΝΙΚΗ","Το άθροισμα της κινητικής και της δυναμικής ενέργειας"],
+["ΥΨΟΣ","Η κατακόρυφη απόσταση από ένα επίπεδο αναφοράς"],
+["ΑΝΥΨΩΣΗ","Όταν σηκώνεις ένα κουτί πιο ψηλά"],
+["ΜΕΤΑΤΡΟΠΗ","Η αλλαγή μιας μορφής ενέργειας σε άλλη"],
+["ΔΙΑΤΗΡΗΣΗ","Η αρχή που λέει ότι η συνολική ενέργεια μένει σταθερή"],
+["ΘΕΡΜΟΤΗΤΑ","Ενέργεια που περνά από το ζεστό στο πιο κρύο"],
+["ΘΕΡΜΟΚΡΑΣΙΑ","Μας λέει πόσο ζεστό ή κρύο είναι κάτι"],
+["ΘΕΡΜΟΜΕΤΡΟ","Δείχνει πόση ζέστη έχει ή αν έχουμε πυρετό"],
+["ΦΩΣ","Το εκπέμπει ένας αναμμένος λαμπτήρας"],
+["ΗΧΟΣ","Αυτό που ακούμε όταν χτυπά ένα κουδούνι"],
+["ΤΡΟΦΗ","Από αυτή παίρνουμε ενέργεια για να κινούμαστε"],
+["ΚΑΥΣΙΜΟ","Η βενζίνη είναι ένα παράδειγμα"],
+["ΚΙΝΗΤΗΡΑΣ","Βάζει το αυτοκίνητο σε κίνηση"],
+["ΣΥΣΠΕΙΡΩΣΗ","Όταν πιέζουμε ένα ελατήριο και γίνεται πιο κοντό"],
+["ΕΠΙΜΗΚΥΝΣΗ","Πόσο μακραίνει ένα ελατήριο όταν το τραβάμε"],
+["ΕΚΚΡΕΜΕΣ","Βαρίδι που κρέμεται και πηγαινοέρχεται"]
+];
+let words=[];
+const el=id=>document.getElementById(id);
+let index=0, letters=[], picked=[], solved=false;
+const word=()=>words[index][0];
+function start(){
+  picked=[]; solved=false;
+  letters=[...word()];
+  for(let i=letters.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    [letters[i],letters[j]]=[letters[j],letters[i]];
+  }
+  if(letters.join("")===word()) letters.push(letters.shift());
+  el("round").textContent="Λέξη "+(index+1)+" από "+words.length;
+  el("clue").textContent=words[index][1];
+  el("message").textContent="";
+  el("next").hidden=true;
+  render();
+}
+function render(){
+  const slots=[...word()].map((_,i)=>{
+    const span=document.createElement("span");
+    span.textContent=letters[picked[i]]||"";
+    return span;
+  });
+  el("slots").replaceChildren(...slots);
+  const buttons=letters.map((letter,i)=>{
+    const button=document.createElement("button");
+    button.textContent=letter;
+    button.disabled=solved||picked.includes(i);
+    button.onclick=()=>{
+      picked.push(i);
+      el("message").textContent="";
+      render();
+      const available=el("letters").querySelector("button:not(:disabled)");
+      (available||el("check")).focus();
+    };
+    return button;
+  });
+  el("letters").replaceChildren(...buttons);
+  el("undo").disabled=solved||picked.length===0;
+  el("hint").disabled=solved;
+  el("check").disabled=solved||picked.length<word().length;
+}
+el("undo").onclick=()=>{picked.pop();el("message").textContent="";render();if(!picked.length)el("letters").querySelector("button").focus();};
+el("hint").onclick=()=>{el("message").textContent="Η λέξη αρχίζει από "+word()[0]+".";};
+el("check").onclick=()=>{
+  if(picked.map(i=>letters[i]).join("")!==word()){
+    el("message").textContent="Η σειρά θέλει διόρθωση. Πάτησε «Σβήσε γράμμα» και ξαναδοκίμασε.";
+    return;
+  }
+  solved=true;
+  render();
+  const last=index===words.length-1;
+  el("message").textContent=last?"Μπράβο! Βρήκες και τις επτά λέξεις.":"Σωστά! Η λέξη είναι "+word()+".";
+  el("next").textContent=last?"Παίξε ξανά ↻":"Επόμενη λέξη →";
+  el("next").hidden=false;
+  el("next").focus();
+};
+function newGame(){
+  const candidates=bank.slice();
+  for(let i=0;i<7;i++){
+    const j=i+Math.floor(Math.random()*(candidates.length-i));
+    [candidates[i],candidates[j]]=[candidates[j],candidates[i]];
+  }
+  words=candidates.slice(0,7);
+  index=0;
+  start();
+}
+el("next").onclick=()=>{
+  if(index+1===words.length) newGame();
+  else {index++;start();}
+  el("heading").focus();
+};
+newGame();
+</script></body></html>
