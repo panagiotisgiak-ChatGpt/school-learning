@@ -48,6 +48,18 @@
                       "url": "hooke-exam.html",
                       "date": "2026-12-15",
                       "type": "app"
+                    },
+                    {
+                      "title": "Φυλλάδιο ασκήσεων – Δύναμη και ισορροπία – Νόμος Hooke",
+                      "url": "dynami-isorropia-askiseis.pdf",
+                      "date": "2026-12-20",
+                      "type": "pdf"
+                    },
+                    {
+                      "title": "🎧 Άκου το μάθημα – Δύναμη και ισορροπία",
+                      "url": "dynami-isorropia-audio.mp3",
+                      "date": "2026-12-20",
+                      "type": "audio"
                     }
                   ]
                 },
@@ -80,6 +92,18 @@
                       "url": "drasi-antidrasi-comic.pdf",
                       "date": "2026-12-15",
                       "type": "pdf"
+                    },
+                    {
+                      "title": "Φυλλάδιο ασκήσεων – Σύνθεση δυνάμεων – Ισορροπία – 3ος νόμος του Νεύτωνα",
+                      "url": "synthesi-tritos-nomos-askiseis.pdf",
+                      "date": "2026-12-20",
+                      "type": "pdf"
+                    },
+                    {
+                      "title": "🎧 Άκου το μάθημα – Σύνθεση δυνάμεων – Ισορροπία – 3ος νόμος του Νεύτωνα",
+                      "url": "synthesi-tritos-nomos-audio.mp3",
+                      "date": "2026-12-20",
+                      "type": "audio"
                     }
                   ]
                 }
@@ -163,6 +187,12 @@
                       "url": "fysiki-kinisis-audio.mp3",
                       "date": "2026-12-16",
                       "type": "audio"
+                    },
+                    {
+                      "title": "Φυλλάδιο ασκήσεων – Θέση, τροχιά και ταχύτητα",
+                      "url": "fysiki-kinisis-askiseis.pdf",
+                      "date": "2026-12-20",
+                      "type": "pdf"
                     }
                   ]
                 },
@@ -492,14 +522,20 @@
             },
             {
               "title": "🎮 Κρεμάλα Φυσικής Α΄ Λυκείου",
-              "url": "kremala-fysiki-a.html",
-              "date": "2026-12-17",
+              "url": "kremala-fysiki-a-v2.html",
+              "date": "2026-12-20",
               "type": "app"
             },
             {
               "title": "🎮 Αναγραμματισμός – Φυσική Α΄ Λυκείου",
               "url": "anagrammatismos-fysiki-a.html",
               "date": "2026-12-18",
+              "type": "app"
+            },
+            {
+              "title": "🎮 Σταυρόλεξο – Φυσική Α΄ Λυκείου",
+              "url": "stavrolexo-fysiki-a.html",
+              "date": "2026-12-20",
               "type": "app"
             }
           ]
@@ -833,6 +869,18 @@
               "url": "anagrammatismos-viologia-a.html",
               "date": "2026-12-18",
               "type": "app"
+            },
+            {
+              "title": "🎮 Σταυρόλεξο 1 – Βιολογία Α΄ Λυκείου",
+              "url": "stavrolexo-viologia-a-1.html",
+              "date": "2026-12-20",
+              "type": "app"
+            },
+            {
+              "title": "🎮 Σταυρόλεξο 2 – Βιολογία Α΄ Λυκείου",
+              "url": "stavrolexo-viologia-a-2.html",
+              "date": "2026-12-20",
+              "type": "app"
             }
           ]
         }
@@ -890,6 +938,12 @@
                       "url": "coulomb-askiseis.pdf",
                       "date": "2026-12-12",
                       "type": "pdf"
+                    },
+                    {
+                      "title": "🎧 Άκου το μάθημα – Νόμος του Coulomb",
+                      "url": "coulomb-audio.mp3",
+                      "date": "2026-12-20",
+                      "type": "audio"
                     }
                   ]
                 },
@@ -918,6 +972,12 @@
                       "url": "ilektriko-pedio-askiseis.pdf",
                       "date": "2026-12-12",
                       "type": "pdf"
+                    },
+                    {
+                      "title": "🎧 Άκου το μάθημα – Ηλεκτρικό πεδίο",
+                      "url": "ilektriko-pedio-audio.mp3",
+                      "date": "2026-12-20",
+                      "type": "audio"
                     }
                   ]
                 },
@@ -946,6 +1006,12 @@
                       "url": "dynamiko-askiseis.pdf",
                       "date": "2026-12-12",
                       "type": "pdf"
+                    },
+                    {
+                      "title": "🎧 Άκου το μάθημα – Δυναμικό – Διαφορά δυναμικού",
+                      "url": "dynamiko-audio.mp3",
+                      "date": "2026-12-20",
+                      "type": "audio"
                     }
                   ]
                 }
@@ -1701,5 +1767,5 @@
       ]
     }
   ],
-  "revision": "2026-12-18-v1.15"
+  "revision": "2026-12-20-v1.16"
 }

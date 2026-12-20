@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="el"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Σταυρόλεξο Βιολογίας Α΄ · Καρδιά και αίμα</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101d31;color:#f5f7fc;font:16px/1.45 system-ui,sans-serif}main{max-width:970px;margin:auto;padding:16px}header{border-left:5px solid #61eac3;padding-left:13px;margin:12px 0 20px}header p{margin:0;color:#9ff0dd;font-weight:650}h1{font-size:clamp(25px,6vw,42px);line-height:1.12;margin:.22em 0}h2{font-size:1.1rem;margin:10px 0}p{margin:.5em 0}.layout{display:grid;grid-template-columns:minmax(0,430px) minmax(0,1fr);gap:20px;align-items:start}.board,.clues{padding:10px;background:#1a2c46;border:1px solid #456581;border-radius:16px}.active{background:#193c4e;border-radius:10px;padding:8px 10px;min-height:60px;margin-bottom:10px;color:#dcfcf5}.grid{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:2px}.cell{position:relative;min-width:0;aspect-ratio:1}.cell input{display:block;width:100%;height:100%;padding:5px 0 0;border:1px solid #829bb6;border-radius:4px;text-align:center;background:#f6fbff;color:#15223a;font:750 clamp(14px,4vw,23px)/1 system-ui}.cell small{pointer-events:none;position:absolute;top:0;left:2px;color:#193450;font-size:clamp(7px,2vw,10px);font-weight:750}.cell.selected input{background:#b6f4ea}.cell input:focus{outline:2px solid #ffbd4c;outline-offset:-2px;background:#ffe8b7}.cell input.wrong{background:#ffc9c6}.controls{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}button{font:inherit;color:#fff;background:#294766;border:1px solid #7d9bb8;border-radius:9px;min-height:44px;padding:7px 10px;cursor:pointer}button:focus-visible{outline:3px solid #ffca60;outline-offset:2px}.controls button:first-child{background:#ffd277;color:#302004}.clues button{display:block;width:100%;text-align:left;margin-bottom:5px}.clues [aria-pressed=true]{background:#12615e;border-color:#70e8cf}#status{color:#ffdc91;margin-bottom:0}#status:empty{margin:0}@media(max-width:700px){.layout{grid-template-columns:1fr}.board{max-width:470px;width:100%;margin:auto}}
+.back{display:inline-flex;align-items:center;min-height:44px;padding:7px 12px;border:1px solid #7d9bb8;border-radius:9px;background:#294766;color:#fff;text-decoration:none;font-weight:700}.back:focus-visible{outline:3px solid #ffca60;outline-offset:2px}
+</style></head>
+<body><main><a id="back" class="back" target="_top" href="https://panagiotisgiak-chatgpt.github.io/school-learning/">← Πίσω</a><header><p>Μαθαίνω &amp; Εξασκούμαι · Βιολογία Α΄ Λυκείου</p><h1>Καρδιά και αίμα</h1></header>
+<p>Διάλεξε υπόδειξη ή πάτησε ένα κουτάκι. Γράψε με ελληνικούς χαρακτήρες. Σε διασταύρωση, πάτησε ξανά για αλλαγή κατεύθυνσης.</p>
+<div class="layout"><section class="board" aria-label="Σταυρόλεξο"><div id="active" class="active" aria-live="polite"></div><div id="grid" class="grid"></div>
+<div class="controls"><button id="check">Έλεγχος</button><button id="help">Δώσε ένα γράμμα</button></div><p id="status" role="status"></p></section>
+<section class="clues" aria-label="Υποδείξεις"><h2>Οριζόντια</h2><div id="across"></div><h2>Κάθετα</h2><div id="down"></div></section></div></main>
+<script>
+"use strict";
+const entries=[[0,8,1,"ΘΡΟΜΒΩΣΗ","Ο σχηματισμός θρόμβου μέσα σε αιμοφόρο αγγείο."],[4,6,1,"ΑΝΑΙΜΙΑ","Κατάσταση στην οποία η αιμοσφαιρίνη του αίματος είναι χαμηλότερη από το φυσιολογικό."],[6,2,1,"ΑΙΜΟΠΕΤΑΛΙΑ","Μικρά στοιχεία του αίματος που βοηθούν να σταματήσει η αιμορραγία."],[7,0,0,"ΤΡΙΧΟΕΙΔΗ","Τα πολύ λεπτά αγγεία όπου ανταλλάσσονται ουσίες ανάμεσα στο αίμα και στους ιστούς."],[10,1,0,"ΥΠΕΡΤΑΣΗ","Όταν η αρτηριακή πίεση παραμένει υψηλότερη από το φυσιολογικό."],[12,0,1,"ΛΕΥΚΟΚΥΤΤΑΡΟ","Κύτταρο του αίματος που βοηθά στην άμυνα του οργανισμού."],[12,5,1,"ΑΓΓΕΙΑ","Σωληνάκια μέσα στα οποία κυκλοφορεί το αίμα."],[12,8,1,"ΚΑΡΔΙΑ","Το όργανο που σπρώχνει το αίμα σε όλο το σώμα."],[15,0,0,"ΚΟΙΛΙΕΣ","Οι δύο κάτω θάλαμοι της καρδιάς."],[17,3,0,"ΠΛΑΣΜΑ","Το υγρό μέρος του αίματος."],[17,6,1,"ΣΦΥΓΜΟΣ","Τον αισθάνεσαι στον καρπό όταν ακουμπήσεις τα δάχτυλά σου πάνω από μια αρτηρία."],[19,8,1,"ΠΙΕΣΗ","Τη μετράμε με πιεσόμετρο."],[20,3,1,"ΑΟΡΤΗ","Η μεγάλη αρτηρία που ξεκινά από την αριστερή κοιλία."],[22,3,0,"ΡΕΖΟΥΣ","Ο παράγοντας που, αν είναι θετικός, δίνει το «+» στην ομάδα αίματος."]];
+const byId=id=>document.getElementById(id);
+const cells=new Map(), starts=new Map(), clues=[];
+const key=(r,c)=>r+","+c;
+let active;
+for(const [r,c,down,word,hint] of entries){
+  const origin=key(r,c);
+  if(!starts.has(origin)) starts.set(origin,starts.size+1);
+  const number=starts.get(origin);
+  const clue={number,down,hint,positions:[]};
+  for(let i=0;i<word.length;i++){
+    const position=key(r+i*down,c+i*(1-down));
+    let cell=cells.get(position);
+    if(!cell){cell={letter:word[i],clues:[]};cells.set(position,cell);}
+    cell.clues.push(clue);
+    clue.positions.push(cell);
+  }
+  clues.push(clue);
+}
+function select(clue,focus=false,scroll=false){
+  active=clue;
+  byId("active").textContent=clue.number+" "+(clue.down?"Κάθετα":"Οριζόντια")+" · "+clue.hint;
+  for(const cell of cells.values()) cell.input.parentElement.classList.toggle("selected",cell.clues.includes(clue));
+  for(const item of clues) item.button.setAttribute("aria-pressed",item===clue);
+  if(focus){
+    const target=clue.positions.find(cell=>!cell.input.value)||clue.positions[0];
+    target.input.focus();
+    if(scroll) byId("active").scrollIntoView({block:"start"});
+  }
+}
+function step(cell,offset){
+  const next=active.positions[active.positions.indexOf(cell)+offset];
+  if(next) next.input.focus();
+}
+for(let r=0;r<25;r++) for(let c=0;c<9;c++){
+  const position=key(r,c), box=document.createElement("div"), cell=cells.get(position);
+  box.className="cell";
+  if(cell){
+    const input=document.createElement("input");
+    input.autocomplete="off";
+    input.spellcheck=false;
+    input.setAttribute("aria-label","Σειρά "+(r+1)+", στήλη "+(c+1));
+    cell.input=input;
+    box.append(input);
+    if(starts.has(position)){
+      const number=document.createElement("small");
+      number.textContent=starts.get(position);
+      number.setAttribute("aria-hidden","true");
+      box.append(number);
+    }
+    input.onfocus=()=>{
+      if(!cell.clues.includes(active)) select(cell.clues[0]);
+      input.select();
+    };
+    let alreadyFocused=false;
+    input.onpointerdown=()=>{alreadyFocused=document.activeElement===input;};
+    input.onclick=()=>{
+      if(alreadyFocused&&cell.clues.length===2) select(cell.clues.find(clue=>clue!==active));
+      alreadyFocused=false;
+      input.select();
+    };
+    input.oninput=()=>{
+      input.value=input.value.toLocaleUpperCase("el").normalize("NFD").replace(/[^Α-Ω]/g,"").slice(-1);
+      input.classList.remove("wrong");
+      byId("status").textContent="";
+      if(input.value) step(cell,1);
+    };
+    input.onkeydown=event=>{
+      if(event.key==="Backspace"&&!input.value){
+        event.preventDefault();
+        step(cell,-1);
+      }
+    };
+  }
+  byId("grid").append(box);
+}
+for(const clue of clues){
+  const button=document.createElement("button");
+  button.textContent=clue.number+". "+clue.hint;
+  button.onclick=()=>select(clue,true,true);
+  clue.button=button;
+  byId(clue.down?"down":"across").append(button);
+}
+byId("check").onclick=()=>{
+  let empty=0,wrong=0;
+  for(const cell of cells.values()){
+    const error=Boolean(cell.input.value)&&cell.input.value!==cell.letter;
+    cell.input.classList.toggle("wrong",error);
+    if(!cell.input.value) empty++;
+    if(error) wrong++;
+  }
+  byId("status").textContent=empty||wrong?"Κενά κουτάκια: "+empty+" · Γράμματα για διόρθωση: "+wrong:"Μπράβο! Έλυσες όλο το σταυρόλεξο.";
+};
+byId("help").onclick=()=>{
+  const cell=active.positions.find(cell=>cell.input.value!==cell.letter);
+  if(cell){
+    cell.input.value=cell.letter;
+    cell.input.classList.remove("wrong");
+    byId("status").textContent="Συμπληρώθηκε ένα γράμμα.";
+  }else byId("status").textContent="Η επιλεγμένη λέξη είναι ήδη σωστή.";
+};
+select(clues[0]);
+byId("back").onclick=event=>{
+  if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||window.top!==window||history.length<2||!document.referrer) return;
+  const previous=new URL(document.referrer);
+  const app=new URL(event.currentTarget.href);
+  if(previous.origin===app.origin&&[app.pathname,app.pathname+"index.html"].includes(previous.pathname)){
+    event.preventDefault();
+    history.back();
+  }
+};
+</script></body></html>
