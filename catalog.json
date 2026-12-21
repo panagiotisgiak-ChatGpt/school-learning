@@ -60,6 +60,13 @@
                       "url": "dynami-isorropia-audio.mp3",
                       "date": "2026-12-20",
                       "type": "audio"
+                    },
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Δύναμη και ισορροπία",
+                      "url": "01-dynami-isorropia-hooke.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
                     }
                   ]
                 },
@@ -104,6 +111,13 @@
                       "url": "synthesi-tritos-nomos-audio.mp3",
                       "date": "2026-12-20",
                       "type": "audio"
+                    },
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Σύνθεση δυνάμεων – Ισορροπία – 3ος νόμος του Νεύτωνα",
+                      "url": "02-synthesi-dynameon-3os-nomos.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
                     }
                   ]
                 }
@@ -193,6 +207,13 @@
                       "url": "fysiki-kinisis-askiseis.pdf",
                       "date": "2026-12-20",
                       "type": "pdf"
+                    },
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Η Φυσική της Κίνησης",
+                      "url": "03-thesi-trochia-tachytita-eok.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
                     }
                   ]
                 },
@@ -249,6 +270,13 @@
                       "url": "epitachynomeni-audio.mp3",
                       "date": "2026-12-16",
                       "type": "audio"
+                    },
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Ευθύγραμμη ομαλά μεταβαλλόμενη κίνηση",
+                      "url": "04-euthygrammi-omala-metavallomeni.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
                     }
                   ]
                 },
@@ -287,6 +315,13 @@
                       "url": "deuteros-nomos-varytita-audio.mp3",
                       "date": "2026-12-17",
                       "type": "audio"
+                    },
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Δύναμη, Βάρος και Β΄ Νόμος του Νεύτωνα",
+                      "url": "05-deuteros-nomos-varos.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
                     }
                   ]
                 },
@@ -325,6 +360,13 @@
                       "url": "trivi-audio.mp3",
                       "date": "2026-12-17",
                       "type": "audio"
+                    },
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Τριβή",
+                      "url": "06-trivi.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
                     }
                   ]
                 }
@@ -433,7 +475,15 @@
                       "type": "quiz"
                     }
                   ],
-                  "extras": []
+                  "extras": [
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Έργο – Ενέργεια",
+                      "url": "07-ergo-dynamis.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
+                    }
+                  ]
                 },
                 {
                   "id": "1-1-3-b",
@@ -457,7 +507,15 @@
                       "type": "quiz"
                     }
                   ],
-                  "extras": []
+                  "extras": [
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Ρυθμοί έργου – Ισχύς",
+                      "url": "08-ergo-ischys.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
+                    }
+                  ]
                 },
                 {
                   "id": "1-1-3-c",
@@ -482,7 +540,15 @@
                       "type": "quiz"
                     }
                   ],
-                  "extras": []
+                  "extras": [
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Έργο και ενέργεια: οι δύο όψεις του ίδιου νομίσματος",
+                      "url": "09-michaniki-energeia.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
+                    }
+                  ]
                 }
               ],
               "curriculum": [
@@ -571,7 +637,15 @@
                       "type": "quiz"
                     }
                   ],
-                  "extras": []
+                  "extras": [
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Τα δομικά στοιχεία της ζωής",
+                      "url": "bio-01-istoi-peptiko.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
+                    }
+                  ]
                 }
               ],
               "curriculum": [
@@ -619,6 +693,13 @@
                       "url": "diplo-taxidi-aimatos-comic.pdf",
                       "date": "2026-12-12",
                       "type": "pdf"
+                    },
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Καρδιά – Αγγεία – Πίεση",
+                      "url": "bio-02-kardia-kykloforiko.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
                     }
                   ]
                 },
@@ -656,6 +737,13 @@
                       "url": "aima-audio.mp3",
                       "date": "2026-12-16",
                       "type": "audio"
+                    },
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Αίμα",
+                      "url": "bio-03-aima-omades.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
                     }
                   ]
                 }
@@ -703,7 +791,15 @@
                       "type": "quiz"
                     }
                   ],
-                  "extras": []
+                  "extras": [
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Νευρικό – Νευρώνες",
+                      "url": "bio-04-nevriko-nevrones.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
+                    }
+                  ]
                 },
                 {
                   "id": "1-2-3-b",
@@ -728,7 +824,15 @@
                       "type": "quiz"
                     }
                   ],
-                  "extras": []
+                  "extras": [
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Περιφερικό Νευρικό Σύστημα",
+                      "url": "bio-05-periferiko-nevriko.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
+                    }
+                  ]
                 },
                 {
                   "id": "1-2-3-c",
@@ -754,7 +858,15 @@
                       "type": "quiz"
                     }
                   ],
-                  "extras": []
+                  "extras": [
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Κεντρικό Νευρικό Σύστημα",
+                      "url": "bio-06-kentriko-nevriko.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
+                    }
+                  ]
                 }
               ],
               "curriculum": [
@@ -811,7 +923,15 @@
                       "type": "quiz"
                     }
                   ],
-                  "extras": []
+                  "extras": [
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Δομή και λειτουργία του αναπαραγωγικού συστήματος",
+                      "url": "bio-07-anaparagogiko.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
+                    }
+                  ]
                 },
                 {
                   "id": "1-2-4-b",
@@ -836,7 +956,15 @@
                       "type": "quiz"
                     }
                   ],
-                  "extras": []
+                  "extras": [
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Ανάπτυξη του εμβρύου – Τοκετός",
+                      "url": "bio-08-anaptyxi-emvryou.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
+                    }
+                  ]
                 }
               ],
               "curriculum": [
@@ -897,6 +1025,48 @@
           "url": "praxi-ergastirio.html",
           "date": "2026-12-18",
           "type": "app"
+        },
+        {
+          "title": "🩸 Εργάζεσαι στην αιμοδοσία",
+          "url": "praxi-aimodosia.html",
+          "date": "2026-12-21",
+          "type": "app"
+        },
+        {
+          "title": "🛗 Εγκλωβισμένος στο ασανσέρ!",
+          "url": "praxi-asanser.html",
+          "date": "2026-12-21",
+          "type": "app"
+        },
+        {
+          "title": "💪 Ανέλαβες ένα γυμναστήριο!",
+          "url": "praxi-gymnastirio.html",
+          "date": "2026-12-21",
+          "type": "app"
+        },
+        {
+          "title": "🦠 Συναγερμός! Μικρόβια εισβάλλουν",
+          "url": "praxi-mikrovia.html",
+          "date": "2026-12-21",
+          "type": "app"
+        },
+        {
+          "title": "🚗 Πόσο καλός οδηγός είσαι;",
+          "url": "praxi-odigos.html",
+          "date": "2026-12-21",
+          "type": "app"
+        },
+        {
+          "title": "🚚 Θα παραδώσεις το εμπόρευμα στην ώρα του;",
+          "url": "praxi-paradosi.html",
+          "date": "2026-12-21",
+          "type": "app"
+        },
+        {
+          "title": "🚴 Προπονητής ποδηλασίας για μια μέρα",
+          "url": "praxi-podilasia.html",
+          "date": "2026-12-21",
+          "type": "app"
         }
       ]
     },
@@ -944,6 +1114,13 @@
                       "url": "coulomb-audio.mp3",
                       "date": "2026-12-20",
                       "type": "audio"
+                    },
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Νόμος του Coulomb",
+                      "url": "b-01-nomos-coulomb.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
                     }
                   ]
                 },
@@ -978,6 +1155,13 @@
                       "url": "ilektriko-pedio-audio.mp3",
                       "date": "2026-12-20",
                       "type": "audio"
+                    },
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Ηλεκτρικό πεδίο",
+                      "url": "b-02-ilektriko-pedio.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
                     }
                   ]
                 },
@@ -1012,6 +1196,13 @@
                       "url": "dynamiko-audio.mp3",
                       "date": "2026-12-20",
                       "type": "audio"
+                    },
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Δυναμικό – Διαφορά δυναμικού",
+                      "url": "b-03-dynamiko-tasi.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
                     }
                   ]
                 }
@@ -1028,6 +1219,15 @@
                 {
                   "id": "2-1-1-3",
                   "title": "1.4 Δυναμικό – Διαφορά δυναμικού"
+                }
+              ],
+              "extras": [
+                {
+                  "title": "📄 Σημειώσεις μελέτης – Κεραυνοί και νευρικό ερέθισμα",
+                  "url": "b-04-keravnoi-nevriko-erethisma.pdf",
+                  "date": "2026-12-21",
+                  "type": "pdf",
+                  "printable": true
                 }
               ]
             },
@@ -1072,6 +1272,13 @@
                       "url": "ilektriko-revma-audio.mp3",
                       "date": "2026-12-16",
                       "type": "audio"
+                    },
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Ηλεκτρικές πηγές και ηλεκτρικό ρεύμα",
+                      "url": "b-05-ilektrikes-piges-revma.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
                     }
                   ]
                 },
@@ -1100,6 +1307,13 @@
                       "url": "kirchhoff-askiseis.pdf",
                       "date": "2026-12-12",
                       "type": "pdf"
+                    },
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Κανόνες του Kirchhoff",
+                      "url": "b-06-kirchhoff.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
                     }
                   ]
                 },
@@ -1128,6 +1342,13 @@
                       "url": "antistasi-syndesmologia-askiseis.pdf",
                       "date": "2026-12-12",
                       "type": "pdf"
+                    },
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Ηλεκτρική αντίσταση – Συνδεσμολογία αντιστατών",
+                      "url": "b-07-antistasi-syndesmologia.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
                     }
                   ]
                 },
@@ -1154,7 +1375,15 @@
                       "type": "quiz"
                     }
                   ],
-                  "extras": []
+                  "extras": [
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Ενέργεια και ισχύς του ηλεκτρικού ρεύματος",
+                      "url": "b-08-energeia-ischys-revmatos.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
+                    }
+                  ]
                 },
                 {
                   "id": "2-1-2-e",
@@ -1179,7 +1408,15 @@
                       "type": "quiz"
                     }
                   ],
-                  "extras": []
+                  "extras": [
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – ΗΕΔ πηγής και νόμος του Ohm για κλειστό κύκλωμα",
+                      "url": "b-09-hed-ohm.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
+                    }
+                  ]
                 }
               ],
               "curriculum": [
@@ -1246,6 +1483,24 @@
           "url": "praxi-ilektrologos.html",
           "date": "2026-12-18",
           "type": "app"
+        },
+        {
+          "title": "💸 Γιατί ήρθε τόσο πολύ το ρεύμα;",
+          "url": "praxi-revma.html",
+          "date": "2026-12-21",
+          "type": "app"
+        },
+        {
+          "title": "🏠 Εξοπλίζεις το καινούργιο σου σπίτι",
+          "url": "praxi-spiti.html",
+          "date": "2026-12-21",
+          "type": "app"
+        },
+        {
+          "title": "⚡ Γιατί με χτυπάει το αυτοκίνητο όταν κατεβαίνω;",
+          "url": "praxi-statikos.html",
+          "date": "2026-12-21",
+          "type": "app"
         }
       ]
     },
@@ -1296,6 +1551,15 @@
                   "id": "3-1-1-5",
                   "title": "1.7 Ο ηλεκτρομαγνήτης"
                 }
+              ],
+              "extras": [
+                {
+                  "title": "📄 Σημειώσεις μελέτης – Μαγνητικά πεδία",
+                  "url": "magnitika-pedia-simeioseis.pdf",
+                  "date": "2026-12-21",
+                  "type": "pdf",
+                  "printable": true
+                }
               ]
             },
             {
@@ -1332,6 +1596,15 @@
                 {
                   "id": "3-1-2-4",
                   "title": "2.5 Κανόνας Lenz"
+                }
+              ],
+              "extras": [
+                {
+                  "title": "📄 Σημειώσεις μελέτης – Επαγωγικά φαινόμενα",
+                  "url": "g-02-epagogika-fainomena.pdf",
+                  "date": "2026-12-21",
+                  "type": "pdf",
+                  "printable": true
                 }
               ]
             },
@@ -1370,6 +1643,15 @@
                   "id": "3-1-3-4",
                   "title": "3.4 Ηλεκτρικές εγκαταστάσεις – Ασφάλειες"
                 }
+              ],
+              "extras": [
+                {
+                  "title": "📄 Σημειώσεις μελέτης – Εναλλασσόμενα ρεύματα",
+                  "url": "g-03-enallassomeno-revma.pdf",
+                  "date": "2026-12-21",
+                  "type": "pdf",
+                  "printable": true
+                }
               ]
             },
             {
@@ -1401,7 +1683,15 @@
                       "date": "2026-12-08"
                     }
                   ],
-                  "extras": []
+                  "extras": [
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Μέρος Α΄ – Εισαγωγή στα μηχανικά κύματα",
+                      "url": "g-04a-michanika-kymata.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
+                    }
+                  ]
                 },
                 {
                   "id": "3-1-4-b",
@@ -1426,7 +1716,15 @@
                       "type": "quiz"
                     }
                   ],
-                  "extras": []
+                  "extras": [
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Μέρος Β΄ – Οι ιδιότητες των κυμάτων",
+                      "url": "g-04b-anaklasi-diathlasi-kymaton.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
+                    }
+                  ]
                 }
               ],
               "curriculum": [
@@ -1501,7 +1799,15 @@
                       "type": "quiz"
                     }
                   ],
-                  "extras": []
+                  "extras": [
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Η ανατομία του σεισμού",
+                      "url": "g-05-seismika-kymata.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
+                    }
+                  ]
                 }
               ],
               "curriculum": [
@@ -1582,6 +1888,15 @@
                   "id": "3-1-6-10",
                   "title": "6.7 Υπέρηχοι και εφαρμογές"
                 }
+              ],
+              "extras": [
+                {
+                  "title": "📄 Σημειώσεις μελέτης – Ηχητικά κύματα",
+                  "url": "g-06-ichitika-kymata.pdf",
+                  "date": "2026-12-21",
+                  "type": "pdf",
+                  "printable": true
+                }
               ]
             },
             {
@@ -1618,6 +1933,15 @@
                 {
                   "id": "3-1-7-4",
                   "title": "7.3.8 Βλάβες από ιοντίζουσα ακτινοβολία"
+                }
+              ],
+              "extras": [
+                {
+                  "title": "📄 Σημειώσεις μελέτης – Ηλεκτρομαγνητικά κύματα",
+                  "url": "g-07-ilektromagnitika-kymata.pdf",
+                  "date": "2026-12-21",
+                  "type": "pdf",
+                  "printable": true
                 }
               ]
             },
@@ -1660,6 +1984,15 @@
                   "id": "3-1-8-5",
                   "title": "8.5 Νόμοι ανάκλασης – Διάχυση"
                 }
+              ],
+              "extras": [
+                {
+                  "title": "📄 Σημειώσεις μελέτης – Φως – Ανάκλαση – Κάτοπτρα",
+                  "url": "g-08-fos-anaklasi-katoptra.pdf",
+                  "date": "2026-12-21",
+                  "type": "pdf",
+                  "printable": true
+                }
               ]
             },
             {
@@ -1701,6 +2034,15 @@
                   "id": "3-1-9-5",
                   "title": "9.10 Ανωμαλίες όρασης"
                 }
+              ],
+              "extras": [
+                {
+                  "title": "📄 Σημειώσεις μελέτης – Διάθλαση – Φακοί – Όραση",
+                  "url": "g-09-diathlasi-fakoi-orasi.pdf",
+                  "date": "2026-12-21",
+                  "type": "pdf",
+                  "printable": true
+                }
               ]
             },
             {
@@ -1738,6 +2080,15 @@
                   "id": "3-1-10-4",
                   "title": "11.7 Επιπτώσεις ραδιενέργειας"
                 }
+              ],
+              "extras": [
+                {
+                  "title": "📄 Σημειώσεις μελέτης – Ακτινοβολίες και περιβάλλον",
+                  "url": "g-11-radienergeia.pdf",
+                  "date": "2026-12-21",
+                  "type": "pdf",
+                  "printable": true
+                }
               ]
             }
           ],
@@ -1763,9 +2114,35 @@
           "url": "praxi-iholiptis.html",
           "date": "2026-12-18",
           "type": "app"
+        },
+        {
+          "title": "🩻 Μια μέρα στο ακτινολογικό εργαστήριο",
+          "url": "praxi-aktinologiko.html",
+          "date": "2026-12-21",
+          "type": "app"
+        },
+        {
+          "title": "👓 Άνοιξες κατάστημα οπτικών",
+          "url": "praxi-optika.html",
+          "date": "2026-12-21",
+          "type": "app"
+        },
+        {
+          "title": "🌊 Το μυστήριο του βυθού",
+          "url": "praxi-vythos.html",
+          "date": "2026-12-21",
+          "type": "app"
         }
       ]
     }
   ],
-  "revision": "2026-12-20-v1.16"
+  "revision": "2026-12-21-v1.17",
+  "extras": [
+    {
+      "title": "🏆 Ο Εκατομμυριούχος των Γνώσεων",
+      "url": "ekatommyriouxos-744.html",
+      "date": "2026-12-21",
+      "type": "app"
+    }
+  ]
 }
