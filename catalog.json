@@ -118,6 +118,12 @@
                       "date": "2026-12-21",
                       "type": "pdf",
                       "printable": true
+                    },
+                    {
+                      "title": "Διαγώνισμα – Σύνθεση δυνάμεων, ισορροπία και 3ος νόμος του Νεύτωνα (2.8–2.10)",
+                      "url": "diagonisma-2-8-2-10.html",
+                      "date": "2026-12-25",
+                      "type": "app"
                     }
                   ]
                 }
@@ -431,7 +437,14 @@
                   "title": "4.11 Τριβή ολίσθησης"
                 }
               ],
-              "extras": []
+              "extras": [
+                {
+                  "title": "Διαγώνισμα – Β΄ νόμος του Νεύτωνα, βάρος και τριβή (4.5–4.9)",
+                  "url": "diagonisma-4-5-4-9.html",
+                  "date": "2026-12-25",
+                  "type": "app"
+                }
+              ]
             },
             {
               "id": "1-1-3",
@@ -1516,21 +1529,44 @@
             {
               "id": "3-1-1",
               "title": "1. Μαγνητικά πεδία",
-              "materials": [
+              "materials": [],
+              "units": [
                 {
-                  "title": "Παρουσίαση – Τα μυστικά του μαγνητισμού (20 διαφάνειες)",
-                  "url": "magnitika-pedia.pdf",
-                  "date": "2026-12-12",
-                  "type": "pdf"
-                },
-                {
-                  "title": "Τεστ γνώσεων (20 ερωτήσεις)",
-                  "url": "magnitika-pedia-test.html",
-                  "date": "2026-12-12",
-                  "type": "quiz"
+                  "id": "3-1-1-a",
+                  "title": "Τα μυστικά του μαγνητισμού",
+                  "coverage": "1.1 – 1.2, 1.3.Γ, 1.4, 1.7",
+                  "topics": [
+                    "Μαγνητικό πεδίο ρευματοφόρου αγωγού",
+                    "Δύναμη Laplace",
+                    "Το σωληνοειδές",
+                    "Φυσικοί μαγνήτες",
+                    "Ο ηλεκτρομαγνήτης"
+                  ],
+                  "materials": [
+                    {
+                      "title": "Παρουσίαση – Τα μυστικά του μαγνητισμού (20 διαφάνειες)",
+                      "url": "magnitika-pedia.pdf",
+                      "date": "2026-12-12",
+                      "type": "pdf"
+                    },
+                    {
+                      "title": "Τεστ γνώσεων (20 ερωτήσεις)",
+                      "url": "magnitika-pedia-test.html",
+                      "date": "2026-12-12",
+                      "type": "quiz"
+                    }
+                  ],
+                  "extras": [
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Μαγνητικά πεδία",
+                      "url": "magnitika-pedia-simeioseis.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
+                    }
+                  ]
                 }
               ],
-              "units": [],
               "curriculum": [
                 {
                   "id": "3-1-1-1",
@@ -1553,34 +1589,48 @@
                   "title": "1.7 Ο ηλεκτρομαγνήτης"
                 }
               ],
-              "extras": [
-                {
-                  "title": "📄 Σημειώσεις μελέτης – Μαγνητικά πεδία",
-                  "url": "magnitika-pedia-simeioseis.pdf",
-                  "date": "2026-12-21",
-                  "type": "pdf",
-                  "printable": true
-                }
-              ]
+              "extras": []
             },
             {
               "id": "3-1-2",
               "title": "2. Επαγωγικά φαινόμενα",
-              "materials": [
+              "materials": [],
+              "units": [
                 {
-                  "title": "Παρουσίαση – Η αόρατη μαγεία του ηλεκτρισμού (21 διαφάνειες)",
-                  "url": "epagogika-fainomena.pdf",
-                  "date": "2026-12-12",
-                  "type": "pdf"
-                },
-                {
-                  "title": "Τεστ γνώσεων (20 ερωτήσεις)",
-                  "url": "epagogika-fainomena-test.html",
-                  "date": "2026-12-12",
-                  "type": "quiz"
+                  "id": "3-1-2-a",
+                  "title": "Η αόρατη μαγεία του ηλεκτρισμού",
+                  "coverage": "2.1 – 2.3, 2.5",
+                  "topics": [
+                    "Ηλεκτρομαγνητική επαγωγή",
+                    "Νόμος ηλεκτρομαγνητικής επαγωγής",
+                    "Αμοιβαία επαγωγή",
+                    "Κανόνας Lenz"
+                  ],
+                  "materials": [
+                    {
+                      "title": "Παρουσίαση – Η αόρατη μαγεία του ηλεκτρισμού (21 διαφάνειες)",
+                      "url": "epagogika-fainomena.pdf",
+                      "date": "2026-12-12",
+                      "type": "pdf"
+                    },
+                    {
+                      "title": "Τεστ γνώσεων (20 ερωτήσεις)",
+                      "url": "epagogika-fainomena-test.html",
+                      "date": "2026-12-12",
+                      "type": "quiz"
+                    }
+                  ],
+                  "extras": [
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Επαγωγικά φαινόμενα",
+                      "url": "g-02-epagogika-fainomena.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
+                    }
+                  ]
                 }
               ],
-              "units": [],
               "curriculum": [
                 {
                   "id": "3-1-2-1",
@@ -1599,34 +1649,48 @@
                   "title": "2.5 Κανόνας Lenz"
                 }
               ],
-              "extras": [
-                {
-                  "title": "📄 Σημειώσεις μελέτης – Επαγωγικά φαινόμενα",
-                  "url": "g-02-epagogika-fainomena.pdf",
-                  "date": "2026-12-21",
-                  "type": "pdf",
-                  "printable": true
-                }
-              ]
+              "extras": []
             },
             {
               "id": "3-1-3",
               "title": "3. Εναλλασσόμενα ρεύματα",
-              "materials": [
+              "materials": [],
+              "units": [
                 {
-                  "title": "Παρουσίαση – Το μεγάλο ταξίδι του ηλεκτρισμού (20 διαφάνειες)",
-                  "url": "enallassomena-revmata.pdf",
-                  "date": "2026-12-12",
-                  "type": "pdf"
-                },
-                {
-                  "title": "Τεστ γνώσεων (20 ερωτήσεις)",
-                  "url": "enallassomena-revmata-test.html",
-                  "date": "2026-12-12",
-                  "type": "quiz"
+                  "id": "3-1-3-a",
+                  "title": "Το μεγάλο ταξίδι του ηλεκτρισμού",
+                  "coverage": "3.1 – 3.4",
+                  "topics": [
+                    "Εναλλασσόμενο ρεύμα",
+                    "Μετασχηματιστής",
+                    "Μεταφορά ηλεκτρικής ενέργειας",
+                    "Ηλεκτρικές εγκαταστάσεις – Ασφάλειες"
+                  ],
+                  "materials": [
+                    {
+                      "title": "Παρουσίαση – Το μεγάλο ταξίδι του ηλεκτρισμού (20 διαφάνειες)",
+                      "url": "enallassomena-revmata.pdf",
+                      "date": "2026-12-12",
+                      "type": "pdf"
+                    },
+                    {
+                      "title": "Τεστ γνώσεων (20 ερωτήσεις)",
+                      "url": "enallassomena-revmata-test.html",
+                      "date": "2026-12-12",
+                      "type": "quiz"
+                    }
+                  ],
+                  "extras": [
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Εναλλασσόμενα ρεύματα",
+                      "url": "g-03-enallassomeno-revma.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
+                    }
+                  ]
                 }
               ],
-              "units": [],
               "curriculum": [
                 {
                   "id": "3-1-3-1",
@@ -1645,15 +1709,7 @@
                   "title": "3.4 Ηλεκτρικές εγκαταστάσεις – Ασφάλειες"
                 }
               ],
-              "extras": [
-                {
-                  "title": "📄 Σημειώσεις μελέτης – Εναλλασσόμενα ρεύματα",
-                  "url": "g-03-enallassomeno-revma.pdf",
-                  "date": "2026-12-21",
-                  "type": "pdf",
-                  "printable": true
-                }
-              ]
+              "extras": []
             },
             {
               "id": "3-1-4",
@@ -1833,21 +1889,49 @@
             {
               "id": "3-1-6",
               "title": "6. Ηχητικά κύματα",
-              "materials": [
+              "materials": [],
+              "units": [
                 {
-                  "title": "Παρουσίαση – Ο μυστικός κόσμος των ήχων (14 διαφάνειες)",
-                  "url": "ichitika-kymata.pdf",
-                  "date": "2026-12-17",
-                  "type": "pdf"
-                },
-                {
-                  "title": "Τεστ γνώσεων – Ηχητικά κύματα",
-                  "url": "ichitika-kymata-test.html",
-                  "date": "2026-12-17",
-                  "type": "quiz"
+                  "id": "3-1-6-a",
+                  "title": "Ο μυστικός κόσμος των ήχων",
+                  "coverage": "6.1 – 6.7",
+                  "topics": [
+                    "Ήχος στον αέρα – Πηγές",
+                    "Διάδοση στον αέρα",
+                    "Μέσα διάδοσης – Ταχύτητα",
+                    "Ένταση",
+                    "Απλοί και σύνθετοι ήχοι",
+                    "Υποκειμενικά χαρακτηριστικά",
+                    "Ύψος",
+                    "Ακουστότητα",
+                    "Χροιά",
+                    "Υπέρηχοι και εφαρμογές"
+                  ],
+                  "materials": [
+                    {
+                      "title": "Παρουσίαση – Ο μυστικός κόσμος των ήχων (14 διαφάνειες)",
+                      "url": "ichitika-kymata.pdf",
+                      "date": "2026-12-17",
+                      "type": "pdf"
+                    },
+                    {
+                      "title": "Τεστ γνώσεων – Ηχητικά κύματα",
+                      "url": "ichitika-kymata-test.html",
+                      "date": "2026-12-17",
+                      "type": "quiz"
+                    }
+                  ],
+                  "extras": [
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Ηχητικά κύματα",
+                      "url": "g-06-ichitika-kymata.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
+                    }
+                  ]
                 }
               ],
-              "units": [],
               "curriculum": [
                 {
                   "id": "3-1-6-1",
@@ -1890,34 +1974,48 @@
                   "title": "6.7 Υπέρηχοι και εφαρμογές"
                 }
               ],
-              "extras": [
-                {
-                  "title": "📄 Σημειώσεις μελέτης – Ηχητικά κύματα",
-                  "url": "g-06-ichitika-kymata.pdf",
-                  "date": "2026-12-21",
-                  "type": "pdf",
-                  "printable": true
-                }
-              ]
+              "extras": []
             },
             {
               "id": "3-1-7",
               "title": "7. Ηλεκτρομαγνητικά κύματα",
-              "materials": [
+              "materials": [],
+              "units": [
                 {
-                  "title": "Παρουσίαση – Τα Αόρατα Κύματα Γύρω Μας (18 διαφάνειες)",
-                  "url": "ilektromagnitika-kymata.pdf",
-                  "date": "2026-12-18",
-                  "type": "pdf"
-                },
-                {
-                  "title": "Τεστ γνώσεων – Ηλεκτρομαγνητικά κύματα",
-                  "url": "ilektromagnitika-kymata-test.html",
-                  "date": "2026-12-18",
-                  "type": "quiz"
+                  "id": "3-1-7-a",
+                  "title": "Τα Αόρατα Κύματα Γύρω Μας",
+                  "coverage": "7.1 – 7.3, 7.3.8",
+                  "topics": [
+                    "Παραγωγή και διάδοση",
+                    "Ταχύτητα",
+                    "Ηλεκτρομαγνητικό φάσμα",
+                    "Βλάβες από ιοντίζουσα ακτινοβολία"
+                  ],
+                  "materials": [
+                    {
+                      "title": "Παρουσίαση – Τα Αόρατα Κύματα Γύρω Μας (18 διαφάνειες)",
+                      "url": "ilektromagnitika-kymata.pdf",
+                      "date": "2026-12-18",
+                      "type": "pdf"
+                    },
+                    {
+                      "title": "Τεστ γνώσεων – Ηλεκτρομαγνητικά κύματα",
+                      "url": "ilektromagnitika-kymata-test.html",
+                      "date": "2026-12-18",
+                      "type": "quiz"
+                    }
+                  ],
+                  "extras": [
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Ηλεκτρομαγνητικά κύματα",
+                      "url": "g-07-ilektromagnitika-kymata.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
+                    }
+                  ]
                 }
               ],
-              "units": [],
               "curriculum": [
                 {
                   "id": "3-1-7-1",
@@ -1936,34 +2034,49 @@
                   "title": "7.3.8 Βλάβες από ιοντίζουσα ακτινοβολία"
                 }
               ],
-              "extras": [
-                {
-                  "title": "📄 Σημειώσεις μελέτης – Ηλεκτρομαγνητικά κύματα",
-                  "url": "g-07-ilektromagnitika-kymata.pdf",
-                  "date": "2026-12-21",
-                  "type": "pdf",
-                  "printable": true
-                }
-              ]
+              "extras": []
             },
             {
               "id": "3-1-8",
               "title": "8. Φως – Ανάκλαση – Κάτοπτρα",
-              "materials": [
+              "materials": [],
+              "units": [
                 {
-                  "title": "Παρουσίαση – Το ταξίδι του φωτός (15 διαφάνειες)",
-                  "url": "fos-anaklasi-katoptra.pdf",
-                  "date": "2026-12-18",
-                  "type": "pdf"
-                },
-                {
-                  "title": "Τεστ γνώσεων – Φως – Ανάκλαση – Κάτοπτρα",
-                  "url": "fos-anaklasi-katoptra-test.html",
-                  "date": "2026-12-18",
-                  "type": "quiz"
+                  "id": "3-1-8-a",
+                  "title": "Το ταξίδι του φωτός",
+                  "coverage": "8.1 – 8.5",
+                  "topics": [
+                    "Φύση του φωτός – Θεωρία κβάντα",
+                    "Ευθύγραμμη διάδοση",
+                    "Ταχύτητα διάδοσης",
+                    "Ανάκλαση",
+                    "Νόμοι ανάκλασης – Διάχυση"
+                  ],
+                  "materials": [
+                    {
+                      "title": "Παρουσίαση – Το ταξίδι του φωτός (15 διαφάνειες)",
+                      "url": "fos-anaklasi-katoptra.pdf",
+                      "date": "2026-12-18",
+                      "type": "pdf"
+                    },
+                    {
+                      "title": "Τεστ γνώσεων – Φως – Ανάκλαση – Κάτοπτρα",
+                      "url": "fos-anaklasi-katoptra-test.html",
+                      "date": "2026-12-18",
+                      "type": "quiz"
+                    }
+                  ],
+                  "extras": [
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Φως – Ανάκλαση – Κάτοπτρα",
+                      "url": "g-08-fos-anaklasi-katoptra.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
+                    }
+                  ]
                 }
               ],
-              "units": [],
               "curriculum": [
                 {
                   "id": "3-1-8-1",
@@ -1986,34 +2099,49 @@
                   "title": "8.5 Νόμοι ανάκλασης – Διάχυση"
                 }
               ],
-              "extras": [
-                {
-                  "title": "📄 Σημειώσεις μελέτης – Φως – Ανάκλαση – Κάτοπτρα",
-                  "url": "g-08-fos-anaklasi-katoptra.pdf",
-                  "date": "2026-12-21",
-                  "type": "pdf",
-                  "printable": true
-                }
-              ]
+              "extras": []
             },
             {
               "id": "3-1-9",
               "title": "9. Διάθλαση – Φακοί – Όραση",
-              "materials": [
+              "materials": [],
+              "units": [
                 {
-                  "title": "Παρουσίαση – Διάθλαση – Φακοί – Όραση (20 διαφάνειες)",
-                  "url": "diathlasi-fakoi-orasi.pdf",
-                  "date": "2026-12-18",
-                  "type": "pdf"
-                },
-                {
-                  "title": "Τεστ γνώσεων – Διάθλαση – Φακοί – Όραση",
-                  "url": "diathlasi-fakoi-orasi-test.html",
-                  "date": "2026-12-18",
-                  "type": "quiz"
+                  "id": "3-1-9-a",
+                  "title": "Διάθλαση – Φακοί – Όραση",
+                  "coverage": "9.1 – 9.3, 9.9 – 9.10",
+                  "topics": [
+                    "Διάθλαση φωτός",
+                    "Νόμος Snell",
+                    "Ορική γωνία – Ολική ανάκλαση",
+                    "Όραση – Μηχανισμός",
+                    "Ανωμαλίες όρασης"
+                  ],
+                  "materials": [
+                    {
+                      "title": "Παρουσίαση – Διάθλαση – Φακοί – Όραση (20 διαφάνειες)",
+                      "url": "diathlasi-fakoi-orasi.pdf",
+                      "date": "2026-12-18",
+                      "type": "pdf"
+                    },
+                    {
+                      "title": "Τεστ γνώσεων – Διάθλαση – Φακοί – Όραση",
+                      "url": "diathlasi-fakoi-orasi-test.html",
+                      "date": "2026-12-18",
+                      "type": "quiz"
+                    }
+                  ],
+                  "extras": [
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Διάθλαση – Φακοί – Όραση",
+                      "url": "g-09-diathlasi-fakoi-orasi.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
+                    }
+                  ]
                 }
               ],
-              "units": [],
               "curriculum": [
                 {
                   "id": "3-1-9-1",
@@ -2036,34 +2164,48 @@
                   "title": "9.10 Ανωμαλίες όρασης"
                 }
               ],
-              "extras": [
-                {
-                  "title": "📄 Σημειώσεις μελέτης – Διάθλαση – Φακοί – Όραση",
-                  "url": "g-09-diathlasi-fakoi-orasi.pdf",
-                  "date": "2026-12-21",
-                  "type": "pdf",
-                  "printable": true
-                }
-              ]
+              "extras": []
             },
             {
               "id": "3-1-10",
               "title": "11. Ακτινοβολίες και περιβάλλον",
-              "materials": [
+              "materials": [],
+              "units": [
                 {
-                  "title": "Παρουσίαση – Η αόρατη δύναμη της ραδιενέργειας (20 διαφάνειες)",
-                  "url": "aktinovolies-perivallon.pdf",
-                  "date": "2026-12-18",
-                  "type": "pdf"
-                },
-                {
-                  "title": "Τεστ γνώσεων – Ακτινοβολίες και περιβάλλον",
-                  "url": "aktinovolies-perivallon-test.html",
-                  "date": "2026-12-18",
-                  "type": "quiz"
+                  "id": "3-1-10-a",
+                  "title": "Η αόρατη δύναμη της ραδιενέργειας",
+                  "coverage": "11.1 – 11.2, 11.6 – 11.7",
+                  "topics": [
+                    "Ραδιενέργεια",
+                    "Ακτινοβολία α, β, γ",
+                    "Πυρηνική σχάση και σύντηξη",
+                    "Επιπτώσεις ραδιενέργειας"
+                  ],
+                  "materials": [
+                    {
+                      "title": "Παρουσίαση – Η αόρατη δύναμη της ραδιενέργειας (20 διαφάνειες)",
+                      "url": "aktinovolies-perivallon.pdf",
+                      "date": "2026-12-18",
+                      "type": "pdf"
+                    },
+                    {
+                      "title": "Τεστ γνώσεων – Ακτινοβολίες και περιβάλλον",
+                      "url": "aktinovolies-perivallon-test.html",
+                      "date": "2026-12-18",
+                      "type": "quiz"
+                    }
+                  ],
+                  "extras": [
+                    {
+                      "title": "📄 Σημειώσεις μελέτης – Ακτινοβολίες και περιβάλλον",
+                      "url": "g-11-radienergeia.pdf",
+                      "date": "2026-12-21",
+                      "type": "pdf",
+                      "printable": true
+                    }
+                  ]
                 }
               ],
-              "units": [],
               "curriculum": [
                 {
                   "id": "3-1-10-1",
@@ -2082,15 +2224,7 @@
                   "title": "11.7 Επιπτώσεις ραδιενέργειας"
                 }
               ],
-              "extras": [
-                {
-                  "title": "📄 Σημειώσεις μελέτης – Ακτινοβολίες και περιβάλλον",
-                  "url": "g-11-radienergeia.pdf",
-                  "date": "2026-12-21",
-                  "type": "pdf",
-                  "printable": true
-                }
-              ]
+              "extras": []
             }
           ],
           "extras": [
@@ -2137,7 +2271,7 @@
       ]
     }
   ],
-  "revision": "2026-12-25-v1.20",
+  "revision": "2026-12-25-v1.21",
   "extras": [
     {
       "title": "🏆 Ο Εκατομμυριούχος των Γνώσεων",
