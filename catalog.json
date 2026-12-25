@@ -982,6 +982,7 @@
           "extras": [
             {
               "title": "🥗 Μαθαίνω να τρέφομαι",
+              "featured": "diatrofi",
               "url": "https://panagiotisgiak-chatgpt.github.io/diatrofi/",
               "date": "2026-12-25",
               "type": "app"
@@ -2142,7 +2143,7 @@
       ]
     }
   ],
-  "revision": "2026-12-21-v1.17",
+  "revision": "2026-12-25-v1.18",
   "extras": [
     {
       "title": "🏆 Ο Εκατομμυριούχος των Γνώσεων",
